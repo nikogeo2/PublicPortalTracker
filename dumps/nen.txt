@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-11-27T16:53:56.263105+00:00
+Staženo: 2026-11-28T15:44:36.977671+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,16 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00039024	Automatizovaný framework pro zpracování technické dokumentace využívající algoritmy AI ve společnosti CNC Chomutov, s.r.o.	Not terminated	CNC Chomutov s.r.o.	17. 12. 2026 10:00
+Detail	N006/25/V00039049	ZÁCHRANA DŘEVOUHELNÉ VYSOKÉ PECE DRAKOV, ETAPA III, kulturní památky, r.č. ÚSKP ČR 30991/8-2454	Awarded	Obec Heřmanovice	28. 11. 2025 13:00
+Detail	N006/26/V00026547	Rekonstrukce víceúčelového hřiště	Termination of performance	OBEC JÍLOVICE	
+Detail	N006/26/V00038797	Pasport kanalizace města Lysá nad Labem	Not terminated	Město Lysá nad Labem	11. 12. 2026 09:00
+Detail	N006/26/V00039021	Dodávka 1 ks služebního vozu pro údržbu v Moravském krasu	Not terminated	Správa jeskyní České republiky	04. 12. 2026 10:00
+Detail	N006/26/V00022014	ZŠ Rožnov pod Radhoštěm - Rekonstrukce elektroinstalace	Awarded	Základní škola Rožnov pod Radhoštěm, Tyršovo nábřeží	05. 08. 2026 11:00
+Detail	N006/26/V00002755	ZZS ZK - Nástavba a stavební úpravy výjezdové základny Valašské Meziříčí	Awarded	Zdravotnická záchranná služba Zlínského kraje, příspěvková organizace	26. 02. 2026 13:00
+Detail	N006/26/V00028471	VN Brno - Risankizumab 2026	Awarded	Vojenská nemocnice Brno	23. 09. 2026 23:59
+Detail	N006/26/V00028833	VN Brno - Upadacitinib 2026	Awarded	Vojenská nemocnice Brno	22. 09. 2026 23:59
+Detail	N006/26/V00016872	Laboratorní pipety Eppendorf a stojánky Karusel	Termination of performance	Ministerstvo obrany	11. 06. 2026 12:00
 Detail	N006/26/V00001905	Příkazní smlouva pro technický dozor investora a koordinátora BOZP	Awarded	Obec Urbanice	
 Detail	N006/25/V00018013	„V 00850 – Zasíťování lokality pro výstavbu 12 RD, Urbanice“	Awarded	Obec Urbanice	15. 07. 2025 10:00
 Detail	N006/26/V00038650	ZZS ZK – Vybudování garáží, parkovacích stání a skladu pneumatik na výjezdové základně Kroměříž	Not terminated	Zdravotnická záchranná služba Zlínského kraje, příspěvková organizace	16. 12. 2026 13:00
@@ -436,7 +446,6 @@ Detail	N006/26/V00038848	Supply of optical-fibre cable III.	Not terminated	Geofy
 Detail	N006/26/V00038808	Vila Benar – Stavební úpravy šikmé části střechy – 2 zadání	Not terminated	Město Slaný	14. 12. 2026 10:00
 Detail	N006/26/V00038275	2. dílčí plnění - Nákup úklidových prostředků.	Awarded	Ministerstvo obrany	
 Detail	N006/25/V00042391	Dodávka a montáž herních prvků Hřiště MATY s.r.o.	Termination of performance	Obec Chodský Újezd	
-Detail	N006/26/V00038797	Pasport kanalizace města Lysá nad Labem	Not terminated	Město Lysá nad Labem	11. 12. 2026 09:00
 Detail	N006/26/V00034624	Papírové ruční utěrky skládané způsobem Z-Z do V	Awarded	Krajské ředitelství policie Karlovarského kraje	03. 11. 2026 10:00
 Detail	N006/26/V00018002	OPRAVY A UDRŽOVÁNÍ STROJNÍHO ZAŘÍZENÍ EOP	Awarded	Elektrárny Opatovice, a.s.	
 Detail	N006/26/V00036632	Smlouva o odvozu a odstranění komunálního a tříděného odpadu - OOP Morkovice	Awarded	Krajské ředitelství policie Zlínského kraje	
@@ -530,15 +539,6 @@ Detail	N006/23/V00009741	Objednávka z RD na zajištění tiskových služeb v r
 Detail	N006/26/V00018241	DNS - Kategorie č. 1 - Zdravotnický spotřební materiál - Výzva č. 36	Awarded	Ministerstvo obrany	
 Detail	N006/26/V00038802	Překlady odborných textů z českého do německého jazyka a z německého do českého jazyka pro potřeby MZK	Not terminated	Moravská zemská knihovna v Brně	16. 12. 2026 12:00
 Detail	N006/26/V00035440	1126/2026-SV Nákup zahraničních periodik rok 2027	Awarded	Ministerstvo obrany	12. 11. 2026 06:00
-Detail	N006/20/V00022531	Vodovod Polnička	Termination of performance	Obec Polnička	17. 12. 2020 08:00
-Detail	N006/25/V00038886	Modernizace sportoviště v obci Labuť	Termination of performance	Obec Staré Sedliště	
-Detail	N006/26/V00035728	Zajištění podpory aplikace HelpDesk a Správce IT	Cancelled	Český statistický úřad	12. 11. 2026 10:00
-Detail	N006/26/V00033090	Supervizní dohled nad průběhem sanace podzemních vod v kontaminačním mraku E, areál společnosti ORLEN Unipetrol a.s. Kralupy nad Vltavou včetně koordinace BOZP	Not terminated	Ministerstvo financí	28. 12. 2026 15:00
-Detail	N006/26/V00038025	Živa č. 6/2026	Awarded	Středisko společných činností AV ČR, v. v. i.	
-Detail	N006/26/V00013787	DNS – Kategorie č. 1 – Zdravotnický spotřební materiál – Výzva č. 41	Awarded	Ministerstvo obrany	
-Detail	N006/18/V00002393	Preventivní údržba, prohlídky, zkoušky a opravy výtahů	Awarded	Zařízení služeb pro Ministerstvo vnitra	02. 01. 2019 10:00
-Detail	N006/26/V00038791	Oprava klimatizace, víka motoru, vodní pumpy a alternátoru na autobuse Scania M321 45M	Not terminated	Ministerstvo obrany	14. 12. 2026 07:00
-Detail	N006/26/V00029771	Kontroly, opravy a servis požárně bezpečnostních zařízení v objektech města Frenštát pod Radhoštěm	Not terminated	Město Frenštát pod Radhoštěm	16. 10. 2026 10:00
 LOAD ANOTHER 50
 Page
 1
