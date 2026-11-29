@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-11-28T15:44:36.977671+00:00
+Staženo: 2026-11-29T15:45:53.019827+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,11 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00034912	Pořízení licencí Microsoft 365 Copilot a souvisejících adopčních služeb	Awarded	Vojenská zdravotní pojišťovna České republiky	
+Detail	N006/26/V00005644	CCMT 2026	Awarded	Ministerstvo průmyslu a obchodu	
+Detail	N006/26/V00024459	Brno – fyzická bezpečnost výukových prostor UO - modernizace - PD	Awarded	Ministerstvo obrany	01. 09. 2026 09:00
+Detail	N006/25/V00002195	Přístavba ZŠ Pivoňka Chříč	Awarded	Základní škola Pivoňka	26. 02. 2025 11:00
+Detail	N006/25/V00035005	Oprava místních komunikací v obci Heřmanovice poškozených po povodni ze září 2024	Awarded	Obec Heřmanovice	
 Detail	N006/26/V00039024	Automatizovaný framework pro zpracování technické dokumentace využívající algoritmy AI ve společnosti CNC Chomutov, s.r.o.	Not terminated	CNC Chomutov s.r.o.	17. 12. 2026 10:00
 Detail	N006/25/V00039049	ZÁCHRANA DŘEVOUHELNÉ VYSOKÉ PECE DRAKOV, ETAPA III, kulturní památky, r.č. ÚSKP ČR 30991/8-2454	Awarded	Obec Heřmanovice	28. 11. 2025 13:00
 Detail	N006/26/V00026547	Rekonstrukce víceúčelového hřiště	Termination of performance	OBEC JÍLOVICE	
@@ -534,11 +539,6 @@ Detail	N006/26/V00038807	Překlady odborných textů z českého do francouzské
 Detail	N006/26/V00001047	Velkoplošná oprava povrchu vozovky - Štokov - 1. etapa	Termination of performance	Obec Chodský Újezd	
 Detail	N006/25/V00016264	Nákup dopravního automobilu pro JSDH Staré Sedliště	Termination of performance	Obec Staré Sedliště	
 Detail	N006/26/V00034298	Licence SQL server	Termination of performance	Národní muzeum	29. 10. 2026 23:59
-Detail	N006/26/V00038381	Dílčí plnění č. 127/26 – provedení opravy brzd a doplnění chladiva do klimatizace pro služební vozidlo Tatra T815-7, VPZ 027-35-63	Awarded	Ministerstvo obrany	
-Detail	N006/23/V00009741	Objednávka z RD na zajištění tiskových služeb v resortu Ministerstva vnitra ČRch dokumentů v prostředí MV ČR	Awarded	Zařízení služeb pro Ministerstvo vnitra	
-Detail	N006/26/V00018241	DNS - Kategorie č. 1 - Zdravotnický spotřební materiál - Výzva č. 36	Awarded	Ministerstvo obrany	
-Detail	N006/26/V00038802	Překlady odborných textů z českého do německého jazyka a z německého do českého jazyka pro potřeby MZK	Not terminated	Moravská zemská knihovna v Brně	16. 12. 2026 12:00
-Detail	N006/26/V00035440	1126/2026-SV Nákup zahraničních periodik rok 2027	Awarded	Ministerstvo obrany	12. 11. 2026 06:00
 LOAD ANOTHER 50
 Page
 1
