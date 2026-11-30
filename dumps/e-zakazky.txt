@@ -1,6 +1,6 @@
 Zdroj: e-zakazky
 URL: https://www.e-zakazky.cz/verejne-zakazky
-Staženo: 2026-11-29T15:46:09.442768+00:00
+Staženo: 2026-11-30T19:37:09.408249+00:00
 ------------------------------------------------------------
 info@zadavatel.cz  Facebook
 Registrovat se Přihlásit se 
@@ -62,16 +62,19 @@ Předp. cena	 
 	
 		 
   
+	Revitalizace objektu bytového domu č. p. 501, Velké Losiny	Obec Velké Losiny	00303551	Zakázka malého rozsahu	Stavební práce	30. 11. 2026	18. 12. 2026	6 000 000,00 Kč	
+
+  
 	Fotovoltaika v obci Lipová-lázně – design and build	Obec Lipová-lázně	00302929	Otevřené řízení	Dodávky	26. 11. 2026	4. 1. 2027	8 900 000,00 Kč	
 
   
 	Opěrná zeď ul.Hlavní I/14 Seba	Město Smržovka	00262579	Otevřené řízení	Stavební práce	27. 11. 2026	21. 12. 2026	5 279 580,98 Kč	
 
-  
-	LINAPLAST – dodávka technologie oběhového hospodářství - granulátory, vstřikovací forma a gravimetrické dávkovací jednotky	LINAPLAST s.r.o.	25348965	Dotační zakázka (mimo režim zákona)	Dodávky	27. 11. 2026	 	6 915 874,00 Kč	
-
 Veřejné zakázky z pohledu dodavatele
 
+
+  
+	LINAPLAST – dodávka technologie oběhového hospodářství - granulátory, vstřikovací forma a gravimetrické dávkovací jednotky	LINAPLAST s.r.o.	25348965	Dotační zakázka (mimo režim zákona)	Dodávky	27. 11. 2026	 	6 915 874,00 Kč	
 
   
 	Dodávka svozového vozidla press	RESPONO, a.s., Cukrovarská 486/16, 682 01 Vyškov	49435612	Otevřené řízení	Dodávky	26. 11. 2026	4. 1. 2027	10 400 000,00 Kč	
@@ -79,11 +82,11 @@ Veřejné zakázky z pohledu dodavatele
   
 	Odvodnění a odvlhčení spodní stavby bytového domu	Společenství vlastníků domu 75 Bedřichov	08692840	Zakázka malého rozsahu	Stavební práce	26. 11. 2026	10. 12. 2026	Neuvedeno	
 
-  
-	Úprava technologie systému zasněžování	Obec Strážné	00580180	Zjednodušené podlimitní řízení	Dodávky	 	 	Neuvedeno	
-
 Zakázkový refresh pro dodavatele
 
+
+  
+	Úprava technologie systému zasněžování	Obec Strážné	00580180	Zjednodušené podlimitní řízení	Dodávky	 	 	Neuvedeno	
 
   
 	Dodávky technických plynů	Centrum dopravního výzkumu, v. v. i.	44994575	Zakázka malého rozsahu	Dodávky	26. 11. 2026	10. 12. 2026	2 000 000,00 Kč	
@@ -91,21 +94,18 @@ Zakázkový refresh pro dodavatele
   
 	Dodávka čteček pro docházkový systém	Centrum dopravního výzkumu, v. v. i.	44994575	Zakázka malého rozsahu	Dodávky	26. 11. 2026	7. 12. 2026	550 000,00 Kč	
 
-  
-	Dodavatel zajištění obsahové, vizuální a multimediální komunikace MČ Brno Maloměřice a -Obřany	Statutární město Brno, MČ Brno - Maloměřice a Obřany	44992785	Poptávkové řízení	Služby	26. 11. 2026	8. 12. 2026	Neuvedeno	
-
 Novelizace stavebního zákona
 
+
+  
+	Dodavatel zajištění obsahové, vizuální a multimediální komunikace MČ Brno Maloměřice a -Obřany	Statutární město Brno, MČ Brno - Maloměřice a Obřany	44992785	Poptávkové řízení	Služby	26. 11. 2026	8. 12. 2026	Neuvedeno	
 
   
 	Restaurování sv. Valentiny	Město Plasy	00258245	Poptávkové řízení	Stavební práce	 	 	1 710 880,00 Kč	
 
   
 	Chodníky v lokalitě U Dobré Vody, Bří. karpíšků a 5. května	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
-
-  
-	TDS a BOZP - Anny Letenské 1680/11 – rekonstrukce a oprava domu pro potřeby PČR	Městská část Praha 2	00063461	Zakázka malého rozsahu	Služby	 	 	Neuvedeno	
-Stránka 1 z 177 (2116 položek)12345. . .177
+Stránka 1 z 177 (2115 položek)12345. . .177
 Copyright © 2026 OTIDEA CZ s.r.o. Verze elektronického nástroje: 4.0
 Obchodní podmínky | GDPR | Manuál dodavatel | Prohlášení
 Chatovat s AI asistentem
