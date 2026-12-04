@@ -1,6 +1,6 @@
 Zdroj: e-zakazky
 URL: https://www.e-zakazky.cz/verejne-zakazky
-Staženo: 2026-12-03T08:00:03.959509+00:00
+Staženo: 2026-12-04T15:12:31.298666+00:00
 ------------------------------------------------------------
 info@zadavatel.cz  Facebook
 Registrovat se Přihlásit se 
@@ -62,7 +62,28 @@ Předp. cena	 
 	
 		 
   
+	Vodojem Šerkovice - rekonstrukce a rozšíření	Svazek vodovodů a kanalizací Tišnovsko	49457004	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
+
+  
+	Sdružené služby na dodávky plynu	Město Planá	00260096	Zakázka malého rozsahu	Dodávky	 	 	53 240,00 Kč	
+
+  
+	Sportovní infrastruktura – Obec Loděnice – Design & Build	Obec Loděnice	00233510	Zjednodušené podlimitní řízení	Stavební práce	3. 12. 2026	22. 12. 2026	Neuvedeno	
+
+Veřejné zakázky z pohledu dodavatele
+
+
+  
+	Zabezpečení komplexních služeb poptávkové dopravy pro město Štětí a místní části	Město Štětí	00264466	Zakázka malého rozsahu	Služby	3. 12. 2026	18. 12. 2026	2 938 500,00 Kč	
+
+  
+	Sportovní areál Olbramice	Obec Olbramice	60798416	Zjednodušené podlimitní řízení	Stavební práce	 	21. 12. 2026	13 942 785,49 Kč	
+
+  
 	Provádění údržby veřejné zeleně MČ Brno-Jundrov v roce 2027	Statutární město Brno, městská část Brno-Jundrov	44992785	Zakázka malého rozsahu	Služby	3. 12. 2026	6. 1. 2027	1 500 000,00 Kč	
+
+Zakázkový refresh pro dodavatele
+
 
   
 	Úklid budov ZŠ Praha - Kbely a Sportovní haly Kbely	Kbelská sportovní, příspěvková organizace	18016669	Zakázka malého rozsahu	Služby	3. 12. 2026	16. 12. 2026	Neuvedeno	
@@ -70,11 +91,11 @@ Předp. cena	 
   
 	Revize hromosvodů v objektech ZŠ, MŠ a TSHK	TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ	64809447	Zakázka malého rozsahu	Služby	2. 12. 2026	17. 12. 2026	Neuvedeno	
 
-Veřejné zakázky z pohledu dodavatele
-
-
   
 	Služby monitorování vývoje v oblastech elektronických komunikací, poštovních služeb a ochrany spotřebitele	Český telekomunikační úřad	70106975	Zakázka malého rozsahu	Služby	2. 12. 2026	14. 12. 2026	3 000 000,00 Kč	
+
+Novelizace stavebního zákona
+
 
   
 	„Novostavba veřejného vodovodu pro město Spálené Poříčí m.č. Záluží“	Město Spálené Poříčí	00257249	Zjednodušené podlimitní řízení	Stavební práce	1. 12. 2026	7. 1. 2027	11 824 846,98 Kč	
@@ -82,30 +103,9 @@ Veřejné zakázky z pohledu dodavatele
   
 	Těžba a přibližování dřeva v lesích obce Velké Losiny	Obec Velké Losiny	00303551	Zakázka malého rozsahu	Služby	1. 12. 2026	17. 12. 2026	700 000,00 Kč	
 
-Zakázkový refresh pro dodavatele
-
-
   
 	Provádění STK a měření emisí v roce 2027	TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ	64809447	Zakázka malého rozsahu	Služby	1. 12. 2026	15. 12. 2026	Neuvedeno	
-
-  
-	Technická podpora stávající spisové služby (uzavřená výzva jen pro oslovené dodavatele)	Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví	47114321	Zakázka malého rozsahu	Služby	1. 12. 2026	11. 12. 2026	Neuvedeno	
-
-  
-	Luka nad Jihlavou, chodník v ul. Úvoz	Městys Luka nad Jihlavou	00286192	Zjednodušené podlimitní řízení	Stavební práce	1. 12. 2026	21. 12. 2026	Neuvedeno	
-
-Novelizace stavebního zákona
-
-
-  
-	Revitalizace objektu bytového domu č. p. 501, Velké Losiny	Obec Velké Losiny	00303551	Zakázka malého rozsahu	Stavební práce	30. 11. 2026	18. 12. 2026	6 000 000,00 Kč	
-
-  
-	Fotovoltaika v obci Lipová-lázně – design and build	Obec Lipová-lázně	00302929	Otevřené řízení	Dodávky	26. 11. 2026	4. 1. 2027	8 900 000,00 Kč	
-
-  
-	Opěrná zeď ul.Hlavní I/14 Seba	Město Smržovka	00262579	Otevřené řízení	Stavební práce	27. 11. 2026	21. 12. 2026	5 279 580,98 Kč	
-Stránka 1 z 177 (2114 položek)12345. . .177
+Stránka 1 z 175 (2097 položek)12345. . .175
 Copyright © 2026 OTIDEA CZ s.r.o. Verze elektronického nástroje: 4.0
 Obchodní podmínky | GDPR | Manuál dodavatel | Prohlášení
 Chatovat s AI asistentem
