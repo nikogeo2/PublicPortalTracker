@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-12-04T15:12:13.247280+00:00
+Staženo: 2026-12-05T15:51:12.511383+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,8 +39,26 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
-Detail	N006/26/V00026461	Energetické úspory společnosti STYROL a.s. - dodávka lisovacího stroje na tvarování polystyrenu	Awarded	STYROL a.s.	05. 10. 2026 09:00
+Detail	N006/26/V00037140	Statické zajištění obvodového zdiva kostela sv. Petra a Pavla v Dolanech u Hlinců	Awarded	Obec Hlince	
+Detail	N006/26/V00034900	Terasy u KD II	Not terminated	Obec Staříč	27. 11. 2026 09:00
+Detail	N006/26/V00036694	Pokračování obnovy kostela sv. Petra a Pavla v Mělníku	Not terminated	Římskokatolická farnost - proboštství Mělník	16. 12. 2026 12:00
+Detail	N006/26/V00039020	Dodávka vybavení pro výuku ZŠ Znojmo, náměstí Republiky 9	Not terminated	Základní škola, Znojmo, náměstí Republiky 9, příspěvková organizace	22. 12. 2026 12:00
+Detail	N006/26/V00038590	Sportovní ostrov Ludvíka Daňka Blansko – poutač a molo	Not terminated	Město Blansko	21. 12. 2026 10:00
+Detail	N006/26/V00039720	Podpora infrastruktury Dipsy	Not terminated	Centrum pro zjišťování výsledků vzdělávání	15. 12. 2026 10:00
+Detail	N006/26/V00039031	VUZ Dědina, blok Sever - dodávka TV včetně příslušenství	Not terminated	Armádní Servisní, příspěvková organizace	15. 12. 2026 18:30
+Detail	N006/26/V00038828	ZAJIŠTĚNÍ SLUŽEB OSTRAHY ČOS - TYRŠŮV DŮM	Not terminated	Česká obec sokolská	17. 12. 2026 10:00
+Detail	N006/26/V00010523	„OBYTNÁ ZÓNA DOLNÍ FOLMAVA č. 23 „VE STRÁNI“ – ÚPRAVA VODNÍHO TOKU IDVT 10275483“	Awarded	Obec Česká Kubice	11. 05. 2026 09:00
+Detail	N006/26/V00022410	Obnova síťové infrastruktury – dodávka síťových prvků pro Národní galerii v Praze	Awarded	Národní galerie v Praze	31. 08. 2026 12:00
+Detail	N006/26/V00034128	RÁMCOVÁ DOHODA - Polotovar pro kompletaci bezpilotního terče	Not terminated	Vojenský technický ústav, s.p.	
+Detail	N006/26/V00038312	DNS02-26-B-11 Dodávka switchů	Awarded	Ústav přístrojové techniky AV ČR, v. v. i.	
+Detail	N006/26/V00023742	AZ Zastávka – demolice stávajícího a výstavba nového společenského centra	Not terminated	Správa uprchlických zařízení Ministerstva vnitra	16. 12. 2026 08:00
+Detail	N006/26/V00039193	PN Brno – datové a hlasové služby 2026	Not terminated	Psychiatrická nemocnice Brno	21. 12. 2026 10:00
+Detail	N006/26/V00036754	Dodávka tiskáren pro SJ ČR II	Cancelled	Správa jeskyní České republiky	18. 11. 2026 10:00
+Detail	N006/26/V00039413	Cementárna Mokrá – obnova kolejí č. 109, 111, 113 a 115	Not terminated	Heidelberg Materials CZ, a.s.	21. 12. 2026 10:00
 Detail	N006/25/V00022433	ZÁSTAVBA LOKALITY RODINNÝCH DOMŮ – SOBČICE	Awarded	Obec Sobčice	21. 07. 2025 09:00
+Detail	N006/26/V00039714	VN Olomouc - dodávka myčky endoskopů	Not terminated	Vojenská nemocnice Olomouc	15. 12. 2026 10:00
+Detail	N006/26/V00039740	DP k RD číslo 25105002669 - Nákup PHM v listopadu 2026	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00026461	Energetické úspory společnosti STYROL a.s. - dodávka lisovacího stroje na tvarování polystyrenu	Awarded	STYROL a.s.	05. 10. 2026 09:00
 Detail	N006/26/V00033689	Nákup kancelářského nábytku 2026	Awarded	Národní archiv	
 Detail	N006/26/V00038969	Dodávka zimních pneumatik pro nákladní automobil	Awarded	Národní archiv	
 Detail	N006/26/V00036523	Převzetí odpadu pro Odpadové centrum Východního Slovácka s.r.o.	Awarded	Odpadové centrum Východního Slovácka s.r.o.	25. 11. 2026 08:00
@@ -521,24 +539,6 @@ Detail	N006/26/V00026457	Nátěry oken - Nádražní okruh 31	Termination of per
 Detail	N006/26/V00037680	DNS02-26-A-59 Dodávka monitoru	Awarded	Ústav přístrojové techniky AV ČR, v. v. i.	
 Detail	N006/26/V00038819	Poskytování služeb technické údržby a úklidových služeb v objektu MK	Not terminated	Ministerstvo kultury	15. 12. 2026 09:00
 Detail	N006/26/V00036988	VUZ Chotusice – stavební úpravy budov č. 42 a 43	Not terminated	Armádní Servisní, příspěvková organizace	05. 01. 2027 10:00
-Detail	N006/26/V00012870	MT NP E 54/2026_U Křemelné most, Dvorec pod Zelenou Horou	Termination of performance	Správa Národního parku Šumava	
-Detail	N006/26/V00039655	Překlady do angličtiny do výstavy Hainz	Awarded	Národní technické muzeum	
-Detail	N006/26/V00012871	MT NP E 73/2026_Žďárek - rota	Termination of performance	Správa Národního parku Šumava	
-Detail	N006/26/V00015619	SZM - AND vytvoření zázemí dočasného vstupu	Termination of performance	Slezské zemské muzeum	
-Detail	N006/26/V00031190	Dlažba plastová	Termination of performance	Ministerstvo vnitra	
-Detail	N006/26/V00039653	Bannery k výstavě Křižík	Awarded	Národní technické muzeum	
-Detail	N006/26/V00039648	Ostrov 13 - výměna pískového filtru ČOV	Not terminated	Krajské ředitelství policie Ústeckého kraje	16. 12. 2026 08:30
-Detail	N006/26/V00038078	Dodávka výpočetní techniky pro ČGS	Not terminated	Česká geologická služba	07. 12. 2026 10:00
-Detail	N006/26/V00014294	SZM - NPDSV - I. etapa realizace výměny svítidel	Termination of performance	Slezské zemské muzeum	
-Detail	N006/26/V00014236	MT INV NP 01/2026_Kepelské Zhůří - Skelná	Termination of performance	Správa Národního parku Šumava	
-Detail	N006/26/V00039652	Převoz mobiliáře do výstavy Křižík	Awarded	Národní technické muzeum	
-Detail	N006/26/V00036706	Pořízení cloudových licencí pro aplikace Atlassian	Awarded	Národní úřad pro kybernetickou a informační bezpečnost	23. 11. 2026 10:00
-Detail	N006/26/V00035519	Rekonstrukce a zateplení budovy na adrese Žižkova 1300/8, Cheb	Not terminated	SAYIN s.r.o.	18. 12. 2026 09:00
-Detail	N006/26/V00014242	MT INV NP 02/2026_Vysoké Lávky	Termination of performance	Správa Národního parku Šumava	
-Detail	N006/26/V00030100	Endoskopická sestava pro ambulantní diagnostiku - pronájem	Awarded	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	26. 09. 2026 10:00
-Detail	N006/26/V00039629	GŘ OL - Šicí stroje Pardubice 2026	Awarded	Vězeňská služba České republiky	
-Detail	N006/26/V00039650	Hudební vystoupení na vernisáži výstavy Fr. Křižík	Awarded	Národní technické muzeum	
-Detail	N006/26/V00038877	MS Praha – výměna čerpadla ÚT obj. SO 01 v JANM	Not terminated	Městský soud v Praze	01. 12. 2026 08:00
 LOAD ANOTHER 50
 Page
 1
@@ -553,7 +553,7 @@ Page
 11
 ...
 Page
-5757
+5758
 NEN System User Support
 ServiceDesk
 +420 272 680 985
