@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-12-05T15:51:12.511383+00:00
+Staženo: 2026-12-06T15:52:27.522432+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,14 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00039067	Vývoj a rozšíření digitální služby SleepFactory MD – wearables, asistent pro terapeuta, lokalizace a interoperabilita	Not terminated	Klinika TES s.r.o.	29. 12. 2026 10:00
+Detail	N006/26/V00039054	Klinické hodnocení a regulatorní zajištění certifikace SleepFactory MD a příslušenství (MDR třída I)	Not terminated	Klinika TES s.r.o.	29. 12. 2026 10:00
+Detail	N006/26/V00039826	Zajištění výstavní plochy na veletrhu IWA Outdoor Classics 2027, Norimberk	Awarded	CzechBusiness	
+Detail	N006/26/V00039825	Zajištění výstavní plochy na veletrhu EnforceTac 2027, Norimberk	Awarded	CzechBusiness	
+Detail	N006/26/V00039824	Zajištění výstavní plochy na veletrhu ISM 2027, Kolín n.Rýnem	Awarded	CzechBusiness	
+Detail	N006/26/V00039823	Obnova hrobky manželů Benešových	Awarded	Husitské muzeum v Táboře	
+Detail	N006/26/V00021176	Oprava parkoviště sídliště Písecká, Bechyně	Awarded	Město Bechyně	
+Detail	N006/26/V00021585	Chodníky Písecká ulice (kolem stadionu) - zpracování PD	Awarded	Město Bechyně	
 Detail	N006/26/V00037140	Statické zajištění obvodového zdiva kostela sv. Petra a Pavla v Dolanech u Hlinců	Awarded	Obec Hlince	
 Detail	N006/26/V00034900	Terasy u KD II	Not terminated	Obec Staříč	27. 11. 2026 09:00
 Detail	N006/26/V00036694	Pokračování obnovy kostela sv. Petra a Pavla v Mělníku	Not terminated	Římskokatolická farnost - proboštství Mělník	16. 12. 2026 12:00
@@ -403,9 +411,7 @@ Detail	N006/26/V00026067	Oprava dvou výtahů v Domě s pečovatelskou službou 
 Detail	N006/26/V00036965	Novostavba ZŠ Stará Boleslav	Not terminated	DSO Svazková škola Stará Boleslav	
 Detail	N006/26/V00038943	QUE-VZ-26-01: Vícekanálová akviziční elektronika pro záznam a měření rychlých signálů	Not terminated	Ústav přístrojové techniky AV ČR, v. v. i.	15. 12. 2026 10:00
 Detail	N006/26/V00033810	Obnova a doplnění uživatelské ICT techniky	Awarded	Česká školní inspekce	26. 10. 2026 10:00
-Detail	N006/26/V00039067	Vývoj a rozšíření digitální služby SleepFactory MD – wearables, asistent pro terapeuta, lokalizace a interoperabilita	Not terminated	Klinika TES s.r.o.	23. 12. 2026 10:00
 Detail	N006/26/V00039712	Technická podpora Rezervačního systému služebních vozidel FS, jeho aktualizace a úpravy 2027-2030	Not terminated	Generální finanční ředitelství	14. 12. 2026 08:30
-Detail	N006/26/V00039054	Klinické hodnocení a regulatorní zajištění certifikace SleepFactory MD a příslušenství (MDR třída I)	Not terminated	Klinika TES s.r.o.	23. 12. 2026 10:00
 Detail	N006/26/V00036237	Zajištění dopravní obslužnosti Moravskoslezského kraje – oblast Karvinsko a Orlovsko	Not terminated	Moravskoslezský kraj	14. 01. 2027 10:00
 Detail	N006/26/V00039577	Výzva č. 20 k RD čj. MO 951116/2025-2230 Servis, opravy a údržba vozidel AP AČR (Praha)	Awarded	Ministerstvo obrany	
 Detail	N006/26/V00039711	Interní a externí disky a RAM	Not terminated	Moravská zemská knihovna v Brně	09. 12. 2026 16:00
@@ -533,12 +539,6 @@ Detail	N006/26/V00030079	Prodlužovací přívod na bubnu, prodlužovací přív
 Detail	N006/26/V00012714	MT NP E 35/2026_Zahrádky	Termination of performance	Správa Národního parku Šumava	
 Detail	N006/26/V00034598	SZM - dodávka stolových (pultových) vitrín	Awarded	Slezské zemské muzeum	
 Detail	N006/26/V00039639	Demontáž rodinného domu č.p. 117, Ústí	Awarded	Obec Ústí	
-Detail	N006/26/V00039642	„Povodňová škoda na silnici č. II/468 Třinec, CRR 142250“	Not terminated	Správa silnic Moravskoslezského kraje, příspěvková organizace	07. 01. 2027 08:00
-Detail	N006/26/V00012823	MT NP A 53/2026_Pustina	Termination of performance	Správa Národního parku Šumava	
-Detail	N006/26/V00026457	Nátěry oken - Nádražní okruh 31	Termination of performance	Slezské zemské muzeum	
-Detail	N006/26/V00037680	DNS02-26-A-59 Dodávka monitoru	Awarded	Ústav přístrojové techniky AV ČR, v. v. i.	
-Detail	N006/26/V00038819	Poskytování služeb technické údržby a úklidových služeb v objektu MK	Not terminated	Ministerstvo kultury	15. 12. 2026 09:00
-Detail	N006/26/V00036988	VUZ Chotusice – stavební úpravy budov č. 42 a 43	Not terminated	Armádní Servisní, příspěvková organizace	05. 01. 2027 10:00
 LOAD ANOTHER 50
 Page
 1
