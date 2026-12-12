@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-12-11T23:49:45.027588+00:00
+Staženo: 2026-12-12T22:34:37.664976+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,11 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00037624	Ventily	Not terminated	Ministerstvo obrany	26. 11. 2026 08:00
+Detail	N006/26/V00024029	Lezecký materiál	Termination of performance	Ministerstvo obrany	26. 08. 2026 07:00
+Detail	N006/26/V00032909	Fotopasti a termovizní monokuláry	Termination of performance	Ministerstvo obrany	22. 10. 2026 07:00
+Detail	N006/26/V00037346	Zajištění bezhotovostního odběru pohonných hmot, provozních kapalin a elektrické energie pro služební vozidla prostřednictvím odběrových karet.	Cancelled	Ministerstvo obrany	09. 12. 2026 01:00
+Detail	N006/26/V00007850	PŘÍSTAVBA A STAVEBNÍ ÚPRAVY TECHNICKÉHO ZÁZEMÍ - Vendolí č.p. 141	Awarded	Obec Vendolí	
 Detail	N006/26/V00039067	Vývoj a rozšíření digitální služby SleepFactory MD – wearables, asistent pro terapeuta, lokalizace a interoperabilita	Not terminated	Klinika TES s.r.o.	29. 12. 2026 10:00
 Detail	N006/26/V00038911	Lelekovice – oprava komunikace Zahumení – část 1	Not terminated	Obec Lelekovice	14. 12. 2026 12:00
 Detail	N006/26/V00038314	Snížení energetické náročnosti gastroprovozu - Základní škola Soběslav, Komenského 20 – dodávka gastro technologie	Not terminated	Základní škola Soběslav, Komenského 20	05. 01. 2027 13:00
@@ -534,11 +539,6 @@ Detail	N006/26/P00000275	PTK - Dodávka a montáž kancelářských a sanitárn�
 Detail	N006/26/V00006350	Služba poskytování satelitního připojení Starlink	Termination of performance	Krajské ředitelství policie Karlovarského kraje	19. 03. 2026 10:00
 Detail	N006/26/V00017574	Výzva č. 5 k RD - ekologická likvidace odpadů v roce 2026 - 2027 (objemný odpad - červen 2026)	Termination of performance	Ministerstvo obrany	
 Detail	N006/26/V00010903	VZ - KŘP KVK – nákup v rámci DNS Tonery originály 2024 – 2032	Termination of performance	Krajské ředitelství policie Karlovarského kraje	
-Detail	N006/26/V00015523	Výzva č. 4 k RD - ekologická likvidace odpadů v roce 2026 - 2027 (odpad Jívová červen 2026)	Termination of performance	Ministerstvo obrany	
-Detail	N006/26/V00010237	Nákup dokovací stanice z RD	Termination of performance	Krajské ředitelství policie Karlovarského kraje	
-Detail	N006/26/V00011378	Výzva č. 3 k RD - ekologická likvidace odpadů v roce 2026 - 2027 (odvoz DEPO)	Termination of performance	Ministerstvo obrany	
-Detail	N006/26/V00013258	Nákup školení SD-WAN	Termination of performance	Krajské ředitelství policie Karlovarského kraje	
-Detail	N006/26/V00040158	Obj. č. 48 k RD č. 523/23-ZE	Awarded	Ministerstvo obrany	
 LOAD ANOTHER 50
 Page
 1
