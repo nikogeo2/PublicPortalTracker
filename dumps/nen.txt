@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-12-12T22:34:37.664976+00:00
+Staženo: 2026-12-13T22:03:20.709370+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,18 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00040417	„Dodávka komponent pro vývoj rovnací stolice a automatické pozicování kotoučových nožů – Elektropohony komponenty a příslušenství“	Not terminated	Form Machines s.r.o.	31. 12. 2026 14:00
+Detail	N006/26/V00034319	Dodávka interaktivních displejů, pylonových systémů a příslušenství do ZŠ Veltrusy	Awarded	Základní škola Veltrusy, příspěvková organizace	
+Detail	N006/25/V00009688	„Rekonstrukce kanalizace v obci Lhotka nad Labem“	Awarded	Obec Lhotka nad Labem	23. 04. 2025 10:00
+Detail	N006/26/V00038896	Čerstvé maso a masné výrobky na období 11.12.2026 - 10.2.2027	Awarded	Vojenská nemocnice Olomouc	
+Detail	N006/26/V00039027	Udržovací práce objektu Thunovská 182/9 Praha 1 – Okna	Not terminated	Ministerstvo vnitra	31. 12. 2026 10:00
+Detail	N006/26/V00026420	Dílčí úsek cyklotrasy č. 37 úsek Město Touškov - Malesice	Awarded	Mikroregion Touškovsko	
+Detail	N006/26/V00031841	OZ Lísková, Merklín	Awarded	Obec Merklín	30. 10. 2026 09:00
+Detail	N006/26/V00033849	Výměna části čidel EPS ve VZ Měřín – II. etapa	Awarded	Vojenská lázeňská a rekreační zařízení, příspěvková organizace	
+Detail	N006/26/V00020749	Offline software pro přípravu, simulaci a validaci robotických trajektorií pro laserové opracování komplexních 3D dílů - reissue	Termination of performance	Fyzikální ústav AV ČR, v. v. i.	20. 07. 2026 10:00
+Detail	N006/26/V00021568	Řídící jednotky	Awarded	Fyzikální ústav AV ČR, v. v. i.	19. 08. 2026 10:00
+Detail	N006/26/V00011598	ÚSPORY ENERGIE KZ DRÁŽNÍ s.r.o.	Awarded	KZ Drážní s.r.o.	12. 05. 2026 10:00
+Detail	N006/26/V00029407	2 „ZALOŽENÍ VÝVOJOVÉHO CENTRA SPOLEČNOSTI METALSAFE s.r.o.“ - DODÁVKA STROJŮ A TECHNOLOGICKÉHO VYBAVENÍ	Termination of performance	Metalsafe s.r.o.	15. 10. 2026 13:00
 Detail	N006/26/V00037624	Ventily	Not terminated	Ministerstvo obrany	26. 11. 2026 08:00
 Detail	N006/26/V00024029	Lezecký materiál	Termination of performance	Ministerstvo obrany	26. 08. 2026 07:00
 Detail	N006/26/V00032909	Fotopasti a termovizní monokuláry	Termination of performance	Ministerstvo obrany	22. 10. 2026 07:00
@@ -527,18 +539,6 @@ Detail	N006/26/V00015639	FVE na budovách obce Slatinice	Awarded	Obec Slatinice	
 Detail	N006/25/V00003029	Pronájem objednávkového a výdejního systému stravy na rok 2025-2026	Termination of performance	Ministerstvo obrany	18. 02. 2025 08:00
 Detail	N006/26/V00025820	Stavba - rekonstrukce střechy letního koupaliště Vřesina u Hlučína	Termination of performance	Obec Vřesina	
 Detail	N006/26/V00034758	Nákup záložních zdrojů	Awarded	Krajské ředitelství policie Karlovarského kraje	05. 11. 2026 10:00
-Detail	N006/24/V00009200	Školení DANESE pro správce sítě na LZ, CRC, IATCC, C2L	Awarded	Ministerstvo obrany	14. 10. 2024 08:00
-Detail	N006/26/V00038536	Zajištění služby incident managmentu	Not terminated	Centrum pro zjišťování výsledků vzdělávání	08. 12. 2026 10:00
-Detail	N006/26/V00037458	Výzva 11b_2026 Kategorie 1 – Počítače, tiskárny a jejich příslušenství	Awarded	Česká průmyslová zdravotní pojišťovna	
-Detail	N006/26/V00037530	APOP 2026 - 46.týden p.č. 69 -Střelecké brýle	Termination of performance	Ministerstvo obrany	24. 11. 2026 09:00
-Detail	N006/26/V00037857	Těžba dříví s přiblížením na OM (Kůň, UKT) na UP 34 dle ZL 15/34/7/2026	Awarded	Správa Krkonošského národního parku	
-Detail	N006/26/V00037619	Výzva k plnění č. 6	Termination of performance	Ministerstvo obrany	
-Detail	N006/26/V00035292	Výzva 10b_2026 Kategorie 1 – Počítače, tiskárny a jejich příslušenství	Awarded	Česká průmyslová zdravotní pojišťovna	
-Detail	N006/26/V00040283	Rekonstrukce kanalizačního řadu ul. Malovarská, Velvary	Awarded	Město Velvary	
-Detail	N006/26/P00000275	PTK - Dodávka a montáž kancelářských a sanitárních kontejnerů – Administrativní komplex	Not terminated	LOM PRAHA s.p.	
-Detail	N006/26/V00006350	Služba poskytování satelitního připojení Starlink	Termination of performance	Krajské ředitelství policie Karlovarského kraje	19. 03. 2026 10:00
-Detail	N006/26/V00017574	Výzva č. 5 k RD - ekologická likvidace odpadů v roce 2026 - 2027 (objemný odpad - červen 2026)	Termination of performance	Ministerstvo obrany	
-Detail	N006/26/V00010903	VZ - KŘP KVK – nákup v rámci DNS Tonery originály 2024 – 2032	Termination of performance	Krajské ředitelství policie Karlovarského kraje	
 LOAD ANOTHER 50
 Page
 1
