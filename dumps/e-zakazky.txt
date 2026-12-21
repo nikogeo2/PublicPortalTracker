@@ -1,6 +1,6 @@
 Zdroj: e-zakazky
 URL: https://www.e-zakazky.cz/verejne-zakazky
-Staženo: 2026-12-20T12:44:41.631074+00:00
+Staženo: 2026-12-21T15:58:09.421072+00:00
 ------------------------------------------------------------
 info@zadavatel.cz  Facebook
 Registrovat se Přihlásit se 
@@ -62,16 +62,19 @@ Předp. cena	 
 	
 		 
   
+	Sběr, přeprava a odstraňování odpadu od 2027	Městys Doubravník	00294268	Zakázka malého rozsahu	Služby	 	 	1 001 510,00 Kč	
+
+  
 	Inovovaná plnicí linka pro fermentované mléčné výrobky	LACRUM Velké Meziříčí, s.r.o.	63992370	Otevřené řízení	Dodávky	19. 12. 2026	18. 1. 2027	14 000 000,00 Kč	
 
   
 	Odstranění stavebních objektů v areálu POSTSERVISU ve Vysočanech	Městská část Praha 9	00063894	Užší řízení	Stavební práce	18. 12. 2026	21. 1. 2027	60 118 000,00 Kč	
 
-  
-	Uherské Hradiště, ul. Hradební - oprava řadu E-3	Slovácké vodárny a kanalizace, a. s.	49453866	Zakázka malého rozsahu	Služby	18. 12. 2026	8. 1. 2027	200 000,00 Kč	
-
 Kvalifikace v souladu se zákonem
 
+
+  
+	Uherské Hradiště, ul. Hradební - oprava řadu E-3	Slovácké vodárny a kanalizace, a. s.	49453866	Zakázka malého rozsahu	Služby	18. 12. 2026	8. 1. 2027	200 000,00 Kč	
 
   
 	Oprava místní komunikace v ulici Šimkova v Hradci Králové	TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ	64809447	Zakázka malého rozsahu	Stavební práce	18. 12. 2026	11. 1. 2027	Neuvedeno	
@@ -79,11 +82,11 @@ Kvalifikace v souladu se zákonem
   
 	Administrátor nadlimitní veřejné zakázky pro realizaci stavby: Multifunkční objekt LÁVKA	Rozvojový fond Pardubice a.s.	25291408	Zakázka malého rozsahu	Služby	18. 12. 2026	12. 1. 2027	Neuvedeno	
 
-  
-	Skladovací hala	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Stavební práce	17. 12. 2026	18. 1. 2027	Neuvedeno	
-
 Obchodní smlouvy bez zbytečných rizik
 
+
+  
+	Skladovací hala	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Stavební práce	17. 12. 2026	18. 1. 2027	Neuvedeno	
 
   
 	Abrazivní škrabka	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	17. 12. 2026	18. 1. 2027	Neuvedeno	
@@ -91,21 +94,18 @@ Obchodní smlouvy bez zbytečných rizik
   
 	nákup stroje nakladače	Obec Nové Bránice	00488224	Zakázka malého rozsahu	Dodávky	 	 	Neuvedeno	
 
-  
-	Kostkovačka zeleniny	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	16. 12. 2026	18. 1. 2027	Neuvedeno	
-
 Novelizace stavebního zákona
 
+
+  
+	Kostkovačka zeleniny	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	16. 12. 2026	18. 1. 2027	Neuvedeno	
 
   
 	Rekonstrukce bytu č. 16, ul. U Obecních domů, čp. 1617, Tábor	Město Tábor	00253014	Zakázka malého rozsahu	Stavební práce	15. 12. 2026	28. 12. 2026	Neuvedeno	
 
   
 	Zateplení a stavební úpravy stávajícího objektu č. p. 1007 v Mnichovicích včetně provedení přípojek	Město Mnichovice	00240478	Otevřené řízení	Stavební práce	15. 12. 2026	18. 1. 2027	44 543 815,10 Kč	
-
-  
-	Dodávky stožárů veřejného osvětlení v roce 2027	TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ	64809447	Zakázka malého rozsahu	Dodávky	15. 12. 2026	5. 1. 2027	Neuvedeno	
-Stránka 1 z 169 (2025 položek)12345. . .169
+Stránka 1 z 169 (2020 položek)12345. . .169
 Copyright © 2026 OTIDEA CZ s.r.o. Verze elektronického nástroje: 4.0
 Obchodní podmínky | GDPR | Manuál dodavatel | Prohlášení
 Chatovat s AI asistentem
