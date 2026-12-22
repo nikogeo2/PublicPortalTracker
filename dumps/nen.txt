@@ -1,3 +1,592 @@
-CHYBA pri nacitani https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10", waiting until "domcontentloaded"
+Zdroj: nen
+URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
+Staženo: 2026-12-22T14:28:22.133421+00:00
+------------------------------------------------------------
+Skip to the Main content (Accesskey: o)
+Skip to the Main navigation (Accesskey: n)
+Skip to the Footer (Accesskey: i)
+Skip to the Login Page (Accesskey: p)
+NEN
+LOGIN
+REGISTRATION
+CZ
+EN
+Change of language
+HOME
+PUBLIC PROCUREMENTS
+CONTRACTING AUTHORITY PROFILES
+REGISTERS
+INFORMATION FOR USERS
+HOMEPUBLIC PROCUREMENTS
+Public Procurements
+LIST OF PUBLIC PROCUREMENTS
+DPS REGISTER
+NEN SYSTEM JOURNAL
+QUALIFICATION SYSTEMS
+List of public procurements
+Quick search
+SEARCH
+ADVANCED SEARCH
+SHOW DETAIL
+	
+NEN SYSTEM NUMBER
+	
+PROCUREMENT PROCEDURE NAME
+	
+STATUS
+	
+CONTRACTING AUTHORITY
+	
+DEADLINE FOR SUBMITTING TENDERS
+
+Detail	N006/26/V00033242	Digitalizace státních symbolů České republiky	Awarded	Ministerstvo vnitra	
+Detail	N006/26/V00041277	Oprava toalet - MSZ v Praze - 3. patro	Awarded	Městské státní zastupitelství v Praze	
+Detail	N006/26/V00027744	Chodník, zpomalovací práh a oprava místní komunikace Bohdalov, v úseku od č.p. 114 směrem k obchvatu obce	Awarded	Městys Bohdalov	
+Detail	N006/26/V00021412	Oprava AZ 30 Magirus	Awarded	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00037032	Rekonstrukce a přístavba radnice MČ Praha 15	Not terminated	Městská část Praha 15	21. 01. 2027 14:00
+Detail	N006/26/V00024550	26-101 Dámské vložky hygienické	Awarded	Správa státních hmotných rezerv	07. 10. 2026 09:00
+Detail	N006/26/V00021322	Prohlídka AZ 30 METZ po 30-ti letech	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00035851	VZMR - Servisní podpora a rozvoj MIS na dobu 24 měsíců	Not terminated	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	29. 12. 2026 10:00
+Detail	N006/26/V00032360	Rámcová dohoda - Rolák SPS 15 PČR 2024	Not terminated	Ministerstvo vnitra	23. 02. 2027 08:15
+Detail	N006/26/V00020597	Pneumatiky na osobní automobily	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00001545	Služby elektronického zdravotnictví OB klinika a.s. - II. vyhlášení	Awarded	OB klinika a.s.	23. 02. 2026 12:00
+Detail	N006/26/V00016423	Ponožky letní do zásahové obuvi	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00016421	Ponožky k PS I.	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00014480	Plavidlo s motorem a podvozkem	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	18. 06. 2026 09:00
+Detail	N006/26/V00032600	Sanace, rekultivace a revitalizace území po těžbě štěrkopísku u Hlučína – II. etapa	Not terminated	Ministerstvo financí	28. 01. 2027 15:00
+Detail	N006/26/V00014421	Parky HZS	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00041260	VN Olomouc- rekonstrukce Domu veteránů-Hospodářského Dvora	Not terminated	Vojenská nemocnice Olomouc	26. 01. 2027 10:00
+Detail	N006/26/V00040024	Projektová dokumentace CHS Semily a ÚO Semily	Not terminated	Hasičský záchranný sbor Libereckého kraje	11. 01. 2027 08:00
+Detail	N006/26/V00041271	Smlouva o poskytování elektronických produktů - Beck Online	Awarded	Městské státní zastupitelství v Praze	
+Detail	N006/26/V00039545	Konzultační a poradenské služby při obnově Invalidovny	Awarded	Národní památkový ústav	
+Detail	N006/26/V00038358	Výstavba HS Jablonné v Podještědí	Not terminated	Hasičský záchranný sbor Libereckého kraje	15. 01. 2027 12:00
+Detail	N006/26/V00014192	Košile a halenky	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00026075	Rámcová dohoda na nákup mobilních telefonů pro Celní správu České republiky	Awarded	Generální ředitelství cel	09. 10. 2026 10:00
+Detail	N006/26/V00035642	LIBEŇSKÝ MOST, č. akce 999984 – LIBE II – Správce stavby	Not terminated	Technická správa komunikací hl. m. Prahy, a.s.	26. 01. 2027 10:00
+Detail	N006/26/V00041156	Přístavba s výtahem MŠ Revoluční – projekční činnost	Not terminated	Základní škola a Mateřská škola Uherské Hradiště, Šafaříkova	14. 01. 2027 10:00
+Detail	N006/26/V00038039	Zajištění úklidových služeb v areálu krajského ředitelství HZS v Olomouci 2027	Awarded	Hasičský záchranný sbor Olomouckého kraje	02. 12. 2026 10:00
+Detail	N006/26/V00013778	PS I.	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00040831	Výměna chladicích systémů, č. ZMR-221	Not terminated	Úřad průmyslového vlastnictví	25. 01. 2027 10:00
+Detail	N006/26/V00038288	Velitelsko-spojový automobil (opakované vyhlášení)	Not terminated	Hasičský záchranný sbor Středočeského kraje	12. 01. 2027 09:00
+Detail	N006/26/V00032617	Modernizace datové sítě MZK – páteřní síťové prvky	Awarded	Moravská zemská knihovna v Brně	12. 11. 2026 09:00
+Detail	N006/26/V00034509	Tisk a doprava 3 různých tiskovin pro DP a IS	Termination of performance	Agentura ochrany přírody a krajiny České republiky	
+Detail	N006/26/V00016800	Přerov - letiště Bochoř, rekonstrukce budovy č. 119 - PD	Awarded	Ministerstvo obrany	20. 07. 2026 09:00
+Detail	N006/26/V00013758	Polobotky	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00013644	Kancelářský nábytek	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00039031	VUZ Dědina, blok Sever - dodávka TV včetně příslušenství	Not terminated	Armádní Servisní, příspěvková organizace	16. 12. 2026 14:00
+Detail	N006/26/V00038115	Nákup příslušenství k analogovým radiostanicím na ÚO Domažlice	Awarded	Hasičský záchranný sbor Plzeňského kraje	
+Detail	N006/26/V00041258	ZÚ Londýn - fyzická ostraha objektu	Awarded	Ministerstvo zahraničních věcí	
+Detail	N006/26/P00000276	Informační systém vzdělávání v rozsahu eEdu-II	Not terminated	Ministerstvo školství, mládeže a tělovýchovy	
+Detail	N006/26/V00012722	PS I. - Letní součástky	Termination of performance	Hasičský záchranný sbor Jihočeského kraje	
+Detail	N006/26/V00025722	Rámcová dohoda - Bunda černá 23 PČR nepromokavá a Expandér do bundy černé 23 PČR nepromokavé	Not terminated	Ministerstvo vnitra	15. 03. 2027 08:15
+Detail	N006/26/V00040105	Monitor životních funkcí do prostředí MRI	Not terminated	Nemocnice Blansko	14. 01. 2027 12:00
+Detail	N006/26/V00040224	Suché oděvy, podobleky a kukly - 31 ks	Awarded	Hasičský záchranný sbor Ústeckého kraje	16. 12. 2026 07:00
+Detail	N006/26/V00038929	SPS 0217 - Čištění kanalizace a související činnosti ve vojenských objektech na teritoriu SPS 0217 Tábor v roce 2027-2028	Awarded	Ministerstvo obrany	08. 12. 2026 10:00
+Detail	N006/26/V00038534	463/2026-7214, RD servis a opravy nástavby T815-7 CAPL 16M1 - 2027	Awarded	Ministerstvo obrany	09. 12. 2026 08:00
+Detail	N006/26/V00038139	Produkce k zajištění preventivních zdravotních vyšetření	Not terminated	Zdravotní pojišťovna ministerstva vnitra České republiky	06. 01. 2027 10:00
+Detail	N006/26/V00041268	Stavební úpravy ZŠ Sulíkov	Awarded	Obec Sulíkov	
+Detail	N006/26/V00037885	Dodávky léků – TALTZ 2026	Not terminated	Revmatologický ústav	18. 01. 2027 10:00
+Detail	N006/26/V00040372	Instalace technického zabezpečení v objektu ZÚ Islámábád	Awarded	Ministerstvo zahraničních věcí	
+Detail	N006/26/V00021999	Dodávka 255 ks VS - košil a halenek pro územní odbory HZS ULK	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
+Detail	N006/25/V00040593	Z 192, STAVEBNÍ ÚPRAVY PANELOVÉHO BYTOVÉHO DOMU, DUB	Awarded	Městys Dub	17. 12. 2025 08:00
+Detail	N006/24/V00019622	PD Přestavba bytového domu Výměník čp. 663 Horní Rokytnice	Awarded	Město Rokytnice nad Jizerou	22. 07. 2024 10:00
+Detail	N006/25/V00018547	Technická podpora DVISÚ - Oracle	Awarded	Ministerstvo obrany	08. 07. 2025 09:00
+Detail	N006/25/V00040968	Pojištění vozidel pro roky 2026-2028	Awarded	Krajské ředitelství policie Plzeňského kraje	
+Detail	N006/25/V00040969	Pojištění vozidel pro roky 2026-2028	Awarded	Krajské ředitelství policie Plzeňského kraje	
+Detail	N006/26/V00032170	Očkovací látky a imunitní séra	Awarded	Uherskohradišťská nemocnice a.s.	02. 11. 2026 10:00
+Detail	N006/26/V00004953	Výstavba audiovizuální techniky - projekce a technický dozor stavebníka	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00027716	AVL – systém kontroly a monitoringu	Not terminated	Technická správa komunikací hl. m. Prahy, a.s.	14. 01. 2027 10:00
+Detail	N006/26/V00028558	VS - PS I – kalhoty tmavomodré pánské letní - měřenka	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
+Detail	N006/26/V00040421	ÚVN-VoFN Praha - Modernizace klíčových informačních systémů v ÚVN - Ekonomický informační systém	Not terminated	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	12. 01. 2027 09:00
+Detail	N006/26/V00027539	Oprava přístupových chodníků Podlesí 542, 547 a stíní pro kontejnery 548 - opakované	Awarded	Město Hodkovice nad Mohelkou	09. 09. 2026 11:00
+Detail	N006/26/V00035128	Testování komponent jaderného paliva 2027 - 2030	Awarded	ČEZ, a. s.	
+Detail	N006/26/V00006157	Osobní padáky - nákup	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00012857	STAVEBNÍ ÚPRAVY PŘÍRODNÍHO KOUPALIŠTĚ - BIOTOP - 2026	Awarded	Město Hodkovice nad Mohelkou	22. 05. 2026 11:00
+Detail	N006/26/V00030477	Servis přístrojů Olympus	Awarded	Institut klinické a experimentální medicíny	22. 10. 2026 11:00
+Detail	N006/23/V00028737	GFŘ Lazarská - rekonstrukce PZTS, VSS, EPS, SKV	Termination of performance	Generální finanční ředitelství	15. 11. 2023 23:59
+Detail	N006/26/V00038509	Smlouva o odvozu a odstranění komunálního odpadu OOP Bystřice pod Hostýnem	Awarded	Krajské ředitelství policie Zlínského kraje	
+Detail	N006/26/V00031683	Zařízení pro nepřetržité terénní monitorování ovzduší a odběr vzorků v reálném čase při biologické hrozbě	Not terminated	Ministerstvo vnitra	25. 01. 2027 10:00
+Detail	N006/26/V00038378	Nákup 4 ks zimních pneumatik z RD pro HZS PLK	Awarded	Hasičský záchranný sbor Plzeňského kraje	
+Detail	N006/26/V00008283	BSAE EDĚ I + II	Not terminated	ČEZ, a. s.	
+Detail	N006/26/V00038886	Umělecké překlady textů z českého jazyka do švédského jazyka rodilým mluvčím	Cancelled	Moravská zemská knihovna v Brně	18. 12. 2026 09:00
+Detail	N006/26/V00038884	Umělecké překlady textů z českého jazyka do norského jazyka rodilým mluvčím	Cancelled	Moravská zemská knihovna v Brně	18. 12. 2026 09:00
+Detail	N006/26/V00034482	DNS – nástěnné kalendáře a diáře 2027	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
+Detail	N006/26/V00038882	Umělecké překlady textů z českého jazyka do dánského jazyka rodilým mluvčím	Cancelled	Moravská zemská knihovna v Brně	18. 12. 2026 09:00
+Detail	N006/26/V00025697	Technická podpora a rozvoj informačního systému vstupu a výstupu (EES) a souvisejících systémů - Rámcová dohoda	Awarded	Ministerstvo vnitra	12. 10. 2026 09:00
+Detail	N006/26/V00038880	Umělecké překlady textů z českého jazyka do španělského jazyka rodilým mluvčím	Cancelled	Moravská zemská knihovna v Brně	18. 12. 2026 09:00
+Detail	N006/26/V00038878	Umělecké překlady textů z českého jazyka do francouzského jazyka rodilým mluvčím	Cancelled	Moravská zemská knihovna v Brně	18. 12. 2026 09:00
+Detail	N006/26/V00006575	Dodávka 3 ks dopravních automobilů - Mercedes Sprinter	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
+Detail	N006/26/V00036080	26-051.2 Sýry přírodní – pořízení a ochraňování	Cancelled	Správa státních hmotných rezerv	21. 12. 2026 10:00
+Detail	N006/26/V00038875	Umělecké překlady textů z českého jazyka do německého jazyka rodilým mluvčím	Cancelled	Moravská zemská knihovna v Brně	18. 12. 2026 09:00
+Detail	N006/26/V00033978	Nákup taktických zdravotnických batohů a IFAK 2	Awarded	Krajské ředitelství policie Pardubického kraje	26. 11. 2026 08:00
+Detail	N006/26/S00000011	Rudá věž smrti - památník obětem zvůle moci a utrpení politických vězňů	Not terminated	Národní památkový ústav	
+Detail	N006/26/V00035207	Pořízení a instalace virtualizačních serverů a licencí	Cancelled	Zlínský kraj	14. 12. 2026 09:00
+Detail	N006/26/V00029509	15 ks komponent hydraulického nářadí k vyprošťování	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
+Detail	N006/26/V00040528	4. dílčí plnění k RD 26105001904	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00039849	Dodávka IP kamer a příslušenství 2.	Awarded	Krajské ředitelství policie Pardubického kraje	16. 12. 2026 08:00
+Detail	N006/26/V00036453	CCTV ŘLP – integrovaný systém – opakovaná VZ	Not terminated	Řízení letového provozu České republiky, státní podnik (ŘLP ČR, s.p.)	17. 12. 2026 12:00
+Detail	N006/26/V00041038	Převoz a likvidace papírového odpadu (skartace) pro objekty PP ČR v Praze a Svojšicích	Not terminated	Ministerstvo vnitra	06. 01. 2027 08:00
+Detail	N006/26/V00039294	Tonery do tiskáren Canon, Hp a Epson (4)	Termination of performance	Centrum sociálních služeb Tloskov	10. 12. 2026 08:00
+Detail	N006/26/V00033962	Nákup zásahových přileb r. 2026	Termination of performance	Hasičský záchranný sbor Plzeňského kraje	
+Detail	N006/26/V00041249	Dodávka výpočetní techniky	Awarded	Správa Pražského hradu	
+Detail	N006/26/V00027743	Výzva č. 13 - panely FV_88 131,4959 kWp	Awarded	PV Design and Build s.r.o.	
+Detail	N006/23/V00035412	Tychonova – modernizace kotelen – projektová dokumentace	Awarded	Armádní Servisní, příspěvková organizace	17. 01. 2024 09:00
+Detail	N006/26/V00034095	Nákup kovového nábytku	Awarded	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00033862	Výzva č.04 - 10355,58 kWp	Awarded	PV Design and Build s.r.o.	
+Detail	N006/26/V00024830	Nákup - Kancelářského, sedacího na lehacího nábytku	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00041246	Dodávka výpočetní techniky	Awarded	Správa Pražského hradu	
+Detail	N006/26/V00032786	Nákup sedacího nábytku	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00039725	436/2026-7214, RD servis a opravy vozidel VW 2027-2028	Awarded	Ministerstvo obrany	15. 12. 2026 08:00
+Detail	N006/26/V00024004	Nákup - Kancelářský, sedací a lehací nábytek	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00022415	Spací pytel pro speciální síly	Not terminated	Ministerstvo obrany	05. 01. 2027 09:00
+Detail	N006/26/V00016213	Hasičská zbrojnice Blučina	Awarded	Obec Blučina	14. 08. 2026 09:00
+Detail	N006/26/V00023580	Nákup Kovového nábytku	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00035460	„WLC Park s.r.o. - úspora energií“	Not terminated	WLC Park s.r.o.	14. 01. 2027 08:30
+Detail	N006/26/V00038026	Automobil nákladní nad 3,5 t - nákup II	Not terminated	Ministerstvo obrany	11. 01. 2027 10:00
+Detail	N006/26/V00024034	Nákup - sedací nábytek	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00041247	Osazení kostela sv. Prokopa sochami světců sv. Prokopa a sv. Vintíře	Awarded	Obec Bezděkov nad Metují	
+Detail	N006/26/V00038544	Celková rekonstrukce bytu č. 9, U Slovanky 268/7, Praha 8	Awarded	Středisko společných činností AV ČR, v. v. i.	
+Detail	N006/26/V00027780	ÚVN - VoFN Praha - zdravotnické zabezpečení - obměna - Chirurgické síto - Cévní a Hrudní	Cancelled	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	17. 09. 2026 10:00
+Detail	N006/26/V00041068	26-117.2 Zdravotnické prostředky - inkontinenční kalhotky	Not terminated	Správa státních hmotných rezerv	25. 01. 2027 09:00
+Detail	N006/26/V00020825	Nákup Kancelářského sedacího a lehacího nábytku	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00030112	ÚVN - VoFN Praha - zdravotnické zabezpečení - obměna – Operační síto – Osteosyntéza	Awarded	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	02. 10. 2026 10:00
+Detail	N006/26/V00035065	Výzva č. 05 - 40 357,17 kWp	Awarded	PV Design and Build s.r.o.	
+Detail	N006/26/V00017339	Nákup kovového nábytku	Termination of performance	Krajské ředitelství policie Moravskoslezského kraje	
+Detail	N006/26/V00038477	Udržovací práce na krovu, ZŠ Hradební, Broumov – 2027	Not terminated	MĚSTO BROUMOV	19. 01. 2027 10:00
+Detail	N006/26/V00040913	Pronájem diskových polí	Not terminated	Ministerstvo spravedlnosti	30. 12. 2026 10:00
+Detail	N006/25/V00016246	Rámcová dohoda - označení (polepy) služebních vozidel	Awarded	Ministerstvo obrany	30. 05. 2025 07:00
+Detail	N006/26/V00030583	„BPS Jílové u Držkova“	Not terminated	BioImpro s.r.o.	11. 01. 2027 08:30
+Detail	N006/26/V00039459	PS 0018 - Oprava čalouněných dveří	Awarded	Ministerstvo obrany	10. 12. 2026 07:00
+Detail	N006/25/V00023941	Rámcová dohoda - servis motocyklů	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00038787	PS 0308 – Oprava vstupních dveří	Awarded	Ministerstvo obrany	09. 12. 2026 07:00
+Detail	N006/26/V00037295	KŘPL-Nákup sedacího nábytku dle RD č. MV-101247-20/VZ-2025	Termination of performance	Krajské ředitelství policie Libereckého kraje	
+Detail	N006/26/V00040958	SENICE NA HANÉ - ULICE SOKOLSKÁ	Awarded	Obec Senice na Hané	
+Detail	N006/26/V00032189	KŘP Lk - Zajištění stravování při služebních akcích na ÚZ Kořenov 1.1.2027 - 31.12.2027	Awarded	Krajské ředitelství policie Libereckého kraje	12. 11. 2026 09:00
+Detail	N006/26/V00039521	Měřicí přístroje pro revizní techniky (2027) - nákup	Not terminated	Ministerstvo obrany	12. 01. 2027 10:00
+Detail	N006/26/V00037698	Hradec Králové - budova kateder 3.-5. NP, vybavení laboratoří a kanceláří	Not terminated	Ministerstvo obrany	13. 01. 2027 10:00
+Detail	N006/26/V00022167	Rekonstrukce kina - Brandýs nad Labem	Awarded	Město Brandýs nad Labem-Stará Boleslav	03. 08. 2026 11:00
+Detail	N006/26/V00041228	Zvýšení dopravní bezpečnosti a parkovací stání v obci Citov	Awarded	Obec Citov	
+Detail	N006/26/V00040070	DNS01-26-O-05: Dodávka optických a optomechanických komponentů kategorie O - Laboratorní zdroje světla	Awarded	Ústav přístrojové techniky AV ČR, v. v. i.	
+Detail	N006/26/V00018344	Tábor, Klokoty – výstavba parku techniky, garáže a dílen – II. etapa – realizace	Awarded	Ministerstvo obrany	26. 08. 2026 09:00
+Detail	N006/26/V00041238	PS 0135 - Porevizní opravy z pololetní kontroly SHZ	Not terminated	Ministerstvo obrany	12. 01. 2027 07:00
+Detail	N006/26/V00040383	Právní a administrativní služby při zadávání veřejných zakázek pro Úřad rozvoje území České republiky	Not terminated	Ministerstvo pro místní rozvoj	13. 01. 2027 10:00
+Detail	N006/26/V00034868	STAVEBNÍ ÚPRAVY č.p. 94 BUKOVICE	Awarded	OBEC BUKOVICE	25. 11. 2026 08:00
+Detail	N006/24/V00004546	Servis Heidelberg 2024 - 2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00037432	Dodávka 59 700 l motorové nafty - arktické	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
+Detail	N006/26/V00035376	DNS - ICT technika II.	Termination of performance	Krajské ředitelství policie Plzeňského kraje	
+Detail	N006/26/V00039265	Dodávka 40 ks kompletů izolačních dýchacích přístrojů vzduchových PSS AirBoss včetně příslušenství	Awarded	Ministerstvo vnitra	
+Detail	N006/24/V00015674	Servis SynMetCliS 2024 -2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00039263	Dodávka 44 ks kompletů izolačních dýchacích přístrojů vzduchových PSS AirBoss včetně příslušenství	Awarded	Ministerstvo vnitra	
+Detail	N006/25/V00029054	Rámcová dohoda - pronájem střelnice Prostějov	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00030482	Živa č. 5/2026	Termination of performance	Středisko společných činností AV ČR, v. v. i.	
+Detail	N006/26/V00036310	261147/2026-SEV - Komponenty pro vývoj UAV	Awarded	Ministerstvo obrany	25. 11. 2026 07:00
+Detail	N006/26/V00010017	ÚP Praha-východ - rekonstrukce plynové kotelny	Awarded	Generální finanční ředitelství	04. 05. 2026 12:00
+Detail	N006/26/V00039231	Neonatologická lůžka	Not terminated	Krajská nemocnice Liberec, a.s.	18. 01. 2027 10:00
+Detail	N006/26/V00039261	Dodávka 32 ks kompletů izolačních dýchacích přístrojů vzduchových PSS AirBoss včetně příslušenství	Awarded	Ministerstvo vnitra	
+Detail	N006/26/V00038853	Dodávka 48 ks kompletů izolačních dýchacích přístrojů vzduchových PSS AirBoss včetně příslušenství	Awarded	Ministerstvo vnitra	
+Detail	N006/26/V00033105	Časopis A/Easy č. 2/2026	Termination of performance	Středisko společných činností AV ČR, v. v. i.	
+Detail	N006/26/V00033188	Časopis A / Magazín - mimořádné číslo v AJ	Termination of performance	Středisko společných činností AV ČR, v. v. i.	
+Detail	N006/26/V00033902	Zajištění ostrahy majetku SPZ a TP Holešov	Awarded	ZRIA, a.s.	02. 11. 2026 10:00
+Detail	N006/26/V00040682	Most přes Lužickou Nisu u INTEXU	Not terminated	STATUTÁRNÍ MĚSTO LIBEREC	15. 01. 2027 11:00
+Detail	N006/26/V00040443	Rekonstrukce rodinného domu Hořiněves čp. 80 na bytový dům se 4 byty dostupného nájemního bydlení	Not terminated	CPR HK s.r.o.	31. 12. 2026 10:00
+Detail	N006/24/V00010295	Kapalina odmrazovací na leteckou techniku Typ I a II	Awarded	Ministerstvo obrany	29. 05. 2024 09:00
+Detail	N006/26/V00037012	Modernizace audiosystému Kina Frenštát pod Radhoštěm	Not terminated	Město Frenštát pod Radhoštěm	22. 12. 2026 10:00
+Detail	N006/24/V00003995	Servis Formica 2024 - 2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00032112	Nákup 2 ks osobních automobilů II.	Awarded	Krajská nemocnice T. Bati, a. s.	27. 10. 2026 09:00
+Detail	N006/24/V00005284	Servis, revize a opravy koncových prvků JSVV u HZS Plzeňského kraje pro r. 2024 – 2026 (nové vyhlášení)	Awarded	Hasičský záchranný sbor Plzeňského kraje	11. 03. 2024 10:00
+Detail	N006/26/V00041234	Dodávka zemního plynu na období 01.01.2027 – 31.12.2028	Awarded	Česká republika - Kancelář Poslanecké sněmovny	
+Detail	N006/26/V00035298	26-056 Elektrocentrála 65 kVA na plošinovém přívěsu s osvětlovací technikou	Not terminated	Správa státních hmotných rezerv	22. 01. 2027 09:00
+Detail	N006/26/V00015290	ÚzP v Rakovníku - rekonstrukce plynové kotelny	Awarded	Generální finanční ředitelství	10. 06. 2026 10:00
+Detail	N006/26/V00041236	Poptávkové řízení - Mikroskopické nástroje	Not terminated	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	29. 12. 2026 10:00
+Detail	N006/26/V00035341	Provádění identifikace mikročástic jaderných materiálů	Cancelled	Státní úřad pro jadernou bezpečnost	22. 12. 2026 09:00
+Detail	N006/26/V00038366	Palbociklib	Not terminated	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	22. 01. 2027 10:00
+Detail	N006/26/V00021769	GDS - Technologie LAN - nákup aktivních prvků - 2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00037699	Víceúčelové hřiště Svatava	Not terminated	Ministerstvo financí	06. 01. 2027 10:00
+Detail	N006/26/V00038912	Úklidové služby v objektech HZS Kraje Vysočina	Awarded	Hasičský záchranný sbor kraje Vysočina	11. 12. 2026 11:00
+Detail	N006/26/V00038007	DNS ICT 8/2026 - nákup síťového úložiště 2. kolo	Awarded	Krajské ředitelství policie kraje Vysočina	
+Detail	N006/26/V00040079	„Náhrada zdroje tepla v objektu teplárny, v obci Rokytnice v Orlických horách“	Not terminated	CENTEP, spol. s r.o.	30. 12. 2026 11:00
+Detail	N006/26/V00041136	BiDi-Me: Komplet softwarových nástrojů a jejich aplikací pro bioinformatickou analýzu sekvenačních dat střevního mikrobiomu, správu výsledkových databází a AI podporovanou interpretaci zdravotních souvislostí	Not terminated	Institute of Applied Biotechnologies a.s.	
+Detail	N006/24/V00017393	Automobil fekální - nákup	Awarded	Ministerstvo obrany	18. 12. 2024 13:30
+Detail	N006/21/V00026222	Programové vybavení – komerční SW a nákup HW pro služby mobilní sítě GSM-tablety	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00005560	Prováděcí smlouva č. 10 k rámcové dohodě na poskytování služeb souvisejících s pořízením dat leteckého laserového skenování ČR - oblast 1300	Termination of performance	Zeměměřický úřad	
+Detail	N006/24/V00004552	Servis KBA 2024 -2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00004875	Prováděcí smlouva č. 8 k rámcové dohodě na poskytování služeb souvisejících s pořízením dat leteckého laserového skenování ČR - oblast 0600	Termination of performance	Zeměměřický úřad	
+Detail	N006/26/V00029129	9545 - Bezpečnostní síť a sběrač událostí z technologických systémů EDU s napojením na SIEM SKČ	Not terminated	ČEZ, a. s.	
+Detail	N006/26/V00033592	Pneumatiky z RD - II	Awarded	Hasičský záchranný sbor Moravskoslezského kraje	
+Detail	N006/26/V00041231	Součinnost při realizaci projektu "Domy na vyhlídce - Brněnec"	Awarded	Obec Brněnec	
+Detail	N006/26/V00002874	Prováděcí smlouva k rámcové dohodě na poskytování služeb souvisejících s pořízením dat leteckého laserového skenování ČR č. 7 - oblast 0800	Termination of performance	Zeměměřický úřad	
+Detail	N006/26/V00033013	Dodávka hygienických a drogistických prostředků pro AS-PO na rok 2027	Not terminated	Armádní Servisní, příspěvková organizace	16. 12. 2026 14:30
+Detail	N006/26/V00038069	Rámcová dohoda strategie a plánování	Not terminated	Zdravotní pojišťovna ministerstva vnitra České republiky	26. 01. 2027 10:00
+Detail	N006/25/V00007856	RD - Provedení servisních prací a oprav u osobních vozidel	Termination of performance	Ministerstvo obrany	25. 03. 2025 07:00
+Detail	N006/26/V00039848	Systém pro zálohování	Not terminated	Psychiatrická nemocnice Horní Beřkovice	21. 01. 2027 10:00
+Detail	N006/26/V00039939	Speciální, studentské a tandemové padáky	Not terminated	Ministerstvo obrany	30. 04. 2027 00:00
+Detail	N006/26/V00040202	Obuv kotníčková III	Awarded	Hasičský záchranný sbor Moravskoslezského kraje	
+Detail	N006/26/V00041208	Dodávky nábytku a didaktických pomůcek - Základní škola, Smiřice, okres Hradec Králové	Awarded	Základní škola, Smiřice, okres Hradec Králové	
+Detail	N006/25/V00029802	Hudební nástroje – nákup II.	Termination of performance	Ministerstvo obrany	03. 11. 2025 10:00
+Detail	N006/26/V00027766	Dodávka PS II varianta B - rok 2026	Termination of performance	Hasičský záchranný sbor Plzeňského kraje	
+Detail	N006/26/V00041223	JEDNOTNÁ TECHNOLOGIE CALLCENTER SKČ	Not terminated	ČEZ, a. s.	
+Detail	N006/26/V00038551	VZMR č. 39/26 – Zajištění recepční a informátorské služby pro OIP 03 – budova Kladenská	Awarded	Státní úřad inspekce práce	
+Detail	N006/26/V00038267	VZ Bedřichov - Výměna podlahových krytin	Awarded	Vojenská lázeňská a rekreační zařízení, příspěvková organizace	03. 12. 2026 09:00
+Detail	N006/26/V00029459	MS Praha - oprava výtahu V22, obj. SO 02 JANM	Termination of performance	Městský soud v Praze	02. 10. 2026 08:00
+Detail	N006/26/V00038865	Rozvoj informačního systému cizinců (CIS) – integrace na NS-EURODAC (Eurodac)	Awarded	Ministerstvo vnitra	
+Detail	N006/26/V00023872	SI - Ravulizumab III.	Awarded	Institut klinické a experimentální medicíny	11. 11. 2026 14:00
+Detail	N006/26/V00039078	Dodávková vozidla pro potřeby ČIŽP kat. M1	Not terminated	Česká inspekce životního prostředí	11. 01. 2027 12:00
+Detail	N006/26/V00026753	Oprava kotelny HS Plasy	Termination of performance	Hasičský záchranný sbor Plzeňského kraje	
+Detail	N006/25/V00021663	Hudební nástroje - nákup	Termination of performance	Ministerstvo obrany	11. 08. 2025 10:00
+Detail	N006/26/V00037186	Silnice II/647 – rekonstrukce mostu ev. č. 647-040..3 přes ul. Grmelova na ul. Mariánskohorská v M. Ostravě	Not terminated	Správa silnic Moravskoslezského kraje, příspěvková organizace	20. 01. 2027 08:00
+Detail	N006/26/V00039738	Zpracování projektové dokumentace a zajištění inženýrské činnosti – Úpravy autokempu Frenštát pod Radhoštěm II	Not terminated	Město Frenštát pod Radhoštěm	31. 12. 2026 08:00
+Detail	N006/26/V00036966	Dodávky radionuklidových generátorů 68Ge/68Ga pro ONM	Not terminated	Krajská nemocnice Liberec, a.s.	29. 01. 2027 10:00
+Detail	N006/26/V00038586	Dodávka 84 ks kompletů izolačních dýchacích přístrojů vzduchových PSS AirBoss včetně příslušenství	Awarded	Ministerstvo vnitra	
+Detail	N006/26/V00040262	ÚP ČR – Havlíčkův Brod – odstranění vlhkosti v suterénu a uzemnění hromosvodu – inženýrská činnost	Cancelled	Úřad práce České republiky	22. 12. 2026 08:00
+Detail	N006/26/V00040499	Služby Auditora kybernetické bezpečnosti	Not terminated	Český statistický úřad	06. 01. 2027 10:00
+Detail	N006/26/V00041072	Dodávka bateriového úložiště pro dobíjecí stanice elektromobilů 2	Not terminated	PUB GAS s.r.o.	19. 01. 2027 10:00
+Detail	N006/26/V00041097	RÁMCOVÁ DOHODA NA DODÁVKU A SERVIS DOBÍJECÍCH STANIC 400 kW	Not terminated	ČEZ, a. s.	
+Detail	N006/26/V00041147	„ECO-Reductant“ - opakované řízení	Not terminated	MetaTech Dynamics s.r.o.	13. 01. 2027 08:30
+Detail	N006/26/V00037756	Kovová propiska	Awarded	Středisko společných činností AV ČR, v. v. i.	
+Detail	N006/26/V00033604	Dodávka 190 ks košil a halenek z RD pro HZS ČR I./2026	Awarded	Hasičský záchranný sbor hlavního města Prahy	
+Detail	N006/26/V00036601	Výzva k plnění č. 1 k rámcové dohodě č. 26105002248	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00035465	Výzva k plnění č. 12 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00000532	Prováděcí smlouva k rámcové dohodě na poskytování služeb souvisejících s pořízením dat leteckého laserového skenování ČR č. 3 - oblast 1200	Termination of performance	Zeměměřický úřad	
+Detail	N006/26/V00032753	2026 Nákup notebooků pro zastupitele a magistrát	Awarded	Statutární město Přerov	13. 11. 2026 10:00
+Detail	N006/26/V00033321	Výzva k plnění č. 4 k rámcové dohodě č. 25105002580	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00039579	Silnice III/4871: Janová, most ev. č. 4871-1	Not terminated	Ředitelství silnic Zlínského kraje,příspěvková organizace	19. 01. 2027 09:00
+Detail	N006/26/V00029785	Kuchyňské nádobí, potřeby, koše na odpadky, koše na prádlo	Termination of performance	Psychiatrická nemocnice Horní Beřkovice	
+Detail	N006/26/V00005110	ÚP ČR – Pardubice – výstavba administrativní budovy	Awarded	Úřad práce České republiky	29. 05. 2026 10:00
+Detail	N006/26/V00006803	Nástavba budovy a rekonstrukce střechy ZŠ Panenské Břežany	Awarded	Obec Panenské Břežany	25. 03. 2026 10:00
+Detail	N006/26/V00004222	ČOV Soběslav - obnova vystrojení kruhové dosazovací nádrže	Termination of performance	Město Soběslav	
+Detail	N006/24/V00002998	RD - praní a chemické čištění	Termination of performance	Ministerstvo obrany	15. 02. 2024 08:00
+Detail	N006/26/V00033311	Výzva k plnění č. 11 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00032917	Nákup sportovního materiálu (D05-01)	Termination of performance	Ministerstvo obrany	22. 10. 2026 07:00
+Detail	N006/26/V00036367	Výměna mostového jeřábu s zesílení jeřábové dráhy	Cancelled	Slévárny Třinec, a.s.	14. 12. 2026 08:00
+Detail	N006/26/V00032896	Výzva k plnění č. 10 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00032565	Revize a kalibrace přístrojů - potápěčský materiál (9)	Termination of performance	Ministerstvo obrany	20. 10. 2026 07:30
+Detail	N006/26/V00032186	Výzva k plnění č. 9 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00038932	Rekonstrukce bytu č. 14 v Doubravě č.p. 348 - opakované zadání	Awarded	Obec Doubrava	11. 12. 2026 10:00
+Detail	N006/26/V00026511	Laboratorní zkoušky vzorků výrobků - přenosné nůžky na živé ploty s vlastním elektrickým pohonem	Termination of performance	Česká obchodní inspekce	08. 09. 2026 10:00
+Detail	N006/26/V00031786	Výzva k plnění č. 7 k rámcové dohodě č. 24105002512	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00031117	Výzva k plnění č. 8 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00034671	Výzva č. 15 k RD - praní a chemické čištění	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00026748	Výzva č. 14 k RD - praní a chemické čištění	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00041218	Objednávka OBJ/02149/2026	Awarded	Statutární město Pardubice	
+Detail	N006/26/V00029333	Výzva k plnění č. 11 k rámcové dohodě č. 26105001889	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00029198	Výzva k plnění č. 10 k rámcové dohodě č. 26105001889	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00040222	Výstavba sportovního plaveckého bazénu při Sportovním gymnáziu Dany a Emila Zátopkových v Ostravě	Not terminated	Moravskoslezský kraj	01. 02. 2027 10:00
+Detail	N006/26/V00018319	Stavba vodovodu a kanalizace pro lokalitu u Vodičků v Soběslavi	Termination of performance	Město Soběslav	13. 07. 2026 10:00
+Detail	N006/26/V00012834	Výzva č. 13 k RD - praní a chemické čištění	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00033508	Nákup 11 ks kovového nábytku z RD Praha IV./2026	Awarded	Hasičský záchranný sbor hlavního města Prahy	
+Detail	N006/26/V00041226	20-26 Instalace venkovních žaluzií BD Glinkova 13-17 a Richtrova 1-5 Brno-Kohoutovice	Not terminated	Statutární město Brno	20. 01. 2027 11:00
+Detail	N006/26/V00002945	„Rekonstrukce objektů v městě Orlová“ - technický dozor stavebníka	Awarded	Město Orlová	17. 02. 2026 10:00
+Detail	N006/26/V00036369	Tryskací kabina pro automatizované tryskání odlitků na Slévárně šedé litiny I	Cancelled	Slévárny Třinec, a.s.	14. 12. 2026 08:00
+Detail	N006/25/V00036345	ZTV pro RD Bobelovka, Jindřichův Hradec	Awarded	Město Jindřichův Hradec	19. 11. 2025 10:00
+Detail	N006/26/V00019531	Měřicí zařízení dýchací techniky	Termination of performance	Hasičský záchranný sbor Královéhradeckého kraje	
+Detail	N006/26/V00030712	Dodávka 155.000 l nafty arktické z RD do vl. úložišť - září 2026	Awarded	Hasičský záchranný sbor Plzeňského kraje	
+Detail	N006/26/V00019229	Oprava komunikací Soběslav 2026	Termination of performance	Město Soběslav	
+Detail	N006/26/V00015235	Dodávky hygienických prostředků (2027-2028)	Not terminated	Vojenská nemocnice Brno	01. 01. 2027 10:00
+Detail	N006/26/V00029003	Výzva k plnění č. 4 k rámcové dohodě č. 26105001894	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00028652	Výzva k plnění č. 6 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00003373	RD - Přeprava 2026	Termination of performance	Ministerstvo obrany	25. 02. 2026 07:00
+Detail	N006/25/V00036322	Rukavice speciální pro létající personál modernizované	Awarded	Ministerstvo obrany	07. 04. 2026 09:00
+Detail	N006/26/V00038968	Vybavení akreditovaných laboratoří - centrální laboratoř PHM 2027	Not terminated	Ministerstvo obrany	01. 02. 2027 10:00
+Detail	N006/26/V00028612	Výzva k plnění č. 7 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00025067	Nákup splitových klimatizací	Awarded	Ministerstvo obrany	28. 08. 2026 02:00
+Detail	N006/26/V00029854	Realizační smlouva č. 4 k RD - Přeprava 2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00026605	Oprava přívěsů (D04-04)	Termination of performance	Ministerstvo obrany	01. 09. 2026 08:00
+Detail	N006/26/V00034348	RD na nákup airsoftových granátů v letech 2026-2027	Awarded	Ministerstvo obrany	28. 10. 2026 18:00
+Detail	N006/26/V00040598	Opravy, servis a údržba vozidel zn. LAND ROVER	Not terminated	Ministerstvo vnitra	26. 01. 2027 09:00
+Detail	N006/26/V00036050	RD na nákup kuchyňských elektrospotřebičů	Awarded	Ministerstvo obrany	12. 11. 2026 08:00
+Detail	N006/26/V00019182	Opravy chodníků Soběslav 2026	Termination of performance	Město Soběslav	
+Detail	N006/26/V00036628	Nákup kuchyňského vybavení pro VK Vyškov	Termination of performance	Vojenská lázeňská a rekreační zařízení, příspěvková organizace	24. 11. 2026 12:00
+Detail	N006/26/V00037702	Nákup videokonferenčních jednotek	Not terminated	Ministerstvo vnitra	06. 01. 2027 10:00
+Detail	N006/26/V00023814	Výzva k plnění č. 3 k rámcové dohodě č. 26105002238	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00035529	261135/2026-SEV - Spotřební materiál pro bezpilotní prostředky	Awarded	Ministerstvo obrany	19. 11. 2026 07:00
+Detail	N006/26/V00026506	Výzva k plnění č. 3 k rámcové dohodě č. 26105001455	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00034594	261103/2026-SEV - Materiál pro UAS	Awarded	Ministerstvo obrany	16. 11. 2026 07:00
+Detail	N006/26/V00035626	Energetické úspory objektu na ul. Hlubinská 1183/6, Ostrava - odsávání	Cancelled	Řemeslný inkubátor Ostrava z.s.	07. 12. 2026 08:00
+Detail	N006/24/V00039129	Zabezpečení služby závodního stravování u VZ 3131 Praha	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041174	Automatický granátomet	Not terminated	Ministerstvo obrany	22. 03. 2027 01:00
+Detail	N006/26/V00038578	Zajištění dočasného stravování pro klienty a zaměstnance Domova Slunovrat	Not terminated	Domov Slunovrat, Ostrava-Přívoz, příspěvková organizace	13. 01. 2027 09:00
+Detail	N006/26/V00034366	FZŠ –Technický automobil hm. kategorie „S“	Not terminated	Hasičský záchranný sbor Jihomoravského kraje	21. 01. 2027 09:00
+Detail	N006/25/V00012952	RD k zabezpečení provozu služebních motorových vozidel značky Škoda pro rok 2025-2027	Awarded	Ministerstvo obrany	11. 05. 2025 00:00
+Detail	N006/26/V00040252	Geometrický plán k. ú. Poříčí nad Sázavou	Awarded	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/26/V00023742	AZ Zastávka – demolice stávajícího a výstavba nového společenského centra	Not terminated	Správa uprchlických zařízení Ministerstva vnitra	05. 01. 2027 08:00
+Detail	N006/25/V00014059	Údržba a opravy vozidel T 815-7 (Tatra FORCE)	Awarded	Ministerstvo obrany	19. 05. 2025 09:00
+Detail	N006/26/V00027153	Vojenská nemocnice – oprava krovu, komínů a střešní krytiny	Not terminated	Město Jaroměř	26. 01. 2027 08:00
+Detail	N006/26/V00041222	Rámcová dohoda na dodávky posilovacího náčiní	Not terminated	Hasičský záchranný sbor Středočeského kraje	05. 01. 2027 09:00
+Detail	N006/25/V00040150	Výběr dodavatele platebních karet pro odběr PHM v civilní distribuční síti pro rok 2026	Awarded	Ministerstvo obrany	12. 12. 2025 01:00
+Detail	N006/25/V00042095	Výběr poskytovatele služeb k zabezpečení servisu a oprav vozidel T810	Awarded	Ministerstvo obrany	15. 01. 2026 01:00
+Detail	N006/26/V00032535	VZ/505/ORG/26 Rekonstrukce rozvodny MMH	Awarded	Statutární město Havířov	29. 10. 2026 10:00
+Detail	N006/26/V00029091	Technické zhodnocení APV ISMP-OVR, PROS, DOPLŇ.	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041028	PS 0624 - Stavební opravy v areálu Stálý park techniky, posádka Vyškov	Not terminated	Ministerstvo obrany	12. 01. 2027 10:00
+Detail	N006/26/V00039227	Výběr dodavatele platebních karet na odběr PHM v civilní distribuční síti na rok 2027	Not terminated	Ministerstvo obrany	10. 12. 2026 08:00
+Detail	N006/26/V00039902	Služby výzkumu a vývoje terénní části a zpracování archeologických výzkumů zadavatele v letech 2027 - 2028	Awarded	Národní památkový ústav	
+Detail	N006/26/V00034349	Nákup materiálu na PTZP	Termination of performance	Ministerstvo obrany	09. 11. 2026 06:30
+Detail	N006/26/V00040717	RD - dodávka toaletního papíru a papírových růčníků	Awarded	Krajská hygienická stanice Ústeckého kraje se sídlem v Ústí nad Labem	
+Detail	N006/26/V00038925	PS 0110 - Údržba venkovních sportovišť v roce 2027 - Stará kasárna	Awarded	Ministerstvo obrany	10. 12. 2026 07:00
+Detail	N006/26/V00041080	Rukavice modulární 2022	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041082	Rukavice taktické 2022	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00035979	DNS CNS TONERY 3 2026	Termination of performance	Krajské ředitelství policie Ústeckého kraje	
+Detail	N006/26/V00038091	Nákup telefonů	Termination of performance	Krajské ředitelství policie Ústeckého kraje	03. 12. 2026 23:59
+Detail	N006/26/V00040523	eHealth a interoperabilita Zdravotnické záchranné služby Zlínského kraje, p.o.	Not terminated	Zdravotnická záchranná služba Zlínského kraje, příspěvková organizace	05. 02. 2027 13:00
+Detail	N006/26/V00038096	26-069 Hala s příhradovou konstrukcí a s příslušenstvím	Not terminated	Správa státních hmotných rezerv	19. 01. 2027 08:00
+Detail	N006/26/V00040992	Rekonstrukce hangáru D pro Leteckou službu Policie ČR – Správce stavby	Not terminated	Ministerstvo vnitra	25. 01. 2027 23:59
+Detail	N006/26/V00027152	Jezdecká kasárna – oprava krovu, komínů a střešní krytiny	Not terminated	Město Jaroměř	26. 01. 2027 08:00
+Detail	N006/26/V00038314	Snížení energetické náročnosti gastroprovozu - Základní škola Soběslav, Komenského 20 – dodávka gastro technologie	Not terminated	Základní škola Soběslav, Komenského 20	07. 01. 2027 12:00
+Detail	N006/26/V00041216	objednávka č. OBJ/02142/26	Termination of performance	Statutární město Pardubice	
+Detail	N006/26/V00040039	Servisní podpora a aktualizace software navigačního systému	Not terminated	Hasičský záchranný sbor Ústeckého kraje	18. 12. 2026 07:00
+Detail	N006/26/V00039643	Taška na zásahovou výstroj - 110 ks	Awarded	Hasičský záchranný sbor Ústeckého kraje	16. 12. 2026 08:00
+Detail	N006/26/V00038641	CHS Litoměřice – rekonstrukce výměníkové stanice	Awarded	Hasičský záchranný sbor Ústeckého kraje	11. 12. 2026 09:00
+Detail	N006/26/V00041213	Péče o stromy vzrostlé na pozemcích v majetku statutárního města Pardubice, jejichž stanoviště je umístěno na plochách zařazených do pasportu veřejné zeleně na území městského obvodu Pardubice III v kalendářním roce 2027	Awarded	Městský obvod Pardubice III	
+Detail	N006/26/V00021612	Libavá - Město Libavá - centrální skladiště zbraní - výstavba - PD	Awarded	Ministerstvo obrany	18. 08. 2026 09:00
+Detail	N006/26/V00038168	RD - komplexní zabezpečení praní zdravotnického prádla, lůžkovin a vojenské výstroje pro pracoviště Liberec v roce 2027-2029.	Not terminated	Ministerstvo obrany	02. 12. 2026 23:59
+Detail	N006/26/V00037964	Transformace a digitalizace personálních procesů v Armádě spásy v České republice, z. s.	Not terminated	Armáda spásy v České republice, z. s.	
+Detail	N006/26/V00040917	Oprava fasády a střechy objektu lékárny, ul. Tanvaldská č.p. 325, Vratislavice	Not terminated	STATUTÁRNÍ MĚSTO LIBEREC	28. 01. 2027 11:00
+Detail	N006/26/V00031211	Automatický zkušební systém pro provádění tahových zkoušek	Not terminated	NOVÁ HUŤ s.r.o.	29. 01. 2027 09:00
+Detail	N006/26/V00041212	Provádění zahradnických a dalších prací spojených s ošetřováním dřevin (rostoucích mimo les) a veřejné zeleně na pozemcích ve vlastnictví statutárního města Pardubice na plochách zařazených do pasportu veřejné zeleně na území MO Pardubice III	Awarded	Městský obvod Pardubice III	
+Detail	N006/26/V00039029	Pečivo a pekárenské výrobky na období od 21.12.2026 do 20.3.2027	Awarded	Vojenská nemocnice Olomouc	
+Detail	N006/26/V00032075	26-086 Elektrocentrála mobilní 160, 250, 400 a 500 kVA	Not terminated	Správa státních hmotných rezerv	08. 02. 2027 09:00
+Detail	N006/26/V00039114	26-014.3 H.M. – výměna pěnidla v SHZ	Not terminated	Správa státních hmotných rezerv	18. 01. 2027 08:00
+Detail	N006/26/V00041211	Likvidace komunálního odpadu z veřejně přístupných pozemků ve vlastnictví statutárního města Pardubice v roce 2027	Awarded	Městský obvod Pardubice III	
+Detail	N006/26/V00039556	Dokončení prototypu SaaS platformy BrainyMonkey.AI / Chatlys - vývoj AI komponent, infrastruktura a pilotní ověření	Not terminated	Chatlys.com s.r.o.	22. 12. 2026 23:59
+Detail	N006/26/V00039025	Mražené potraviny na období od 21.12.2026 do 20.2.2027	Awarded	Vojenská nemocnice Olomouc	
+Detail	N006/26/V00040387	Účetní, mzdové a daňové služby	Not terminated	International Neurodegenerative Disorders Research Center, zapsaný ústav	28. 12. 2026 10:00
+Detail	N006/26/V00041209	Provádění údržby a oprav místních a veřejně přístupných účelových komunikací v majetku statutárního města Pardubice umístěných na území MO Pardubice III a ve správě MO Pardubice III	Awarded	Městský obvod Pardubice III	
+Detail	N006/26/V00036988	VUZ Chotusice – stavební úpravy budov č. 42 a 43	Not terminated	Armádní Servisní, příspěvková organizace	07. 01. 2027 10:00
+Detail	N006/26/V00033650	Úklidové služby pro KNTB, a.s.	Not terminated	Krajská nemocnice T. Bati, a. s.	22. 01. 2027 09:00
+Detail	N006/26/V00040683	„Drahlov, místní komunikace k MŠ – 1. etapa“	Not terminated	Obec Charváty	06. 01. 2027 17:00
+Detail	N006/26/V00031772	Výzva k poskytnutí plnění č. 5/2026 k RD MO 65298/2026-2230 Učitel autoškoly skupiny B (POÚ) Hradec Králové	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00041207	Stavební úpravy objektu na parc.č.st. 505 v k. ú. Lukov u Zlína	Awarded	Obec Lukov	
+Detail	N006/26/V00035147	Nákup technických plynů - 10/2026	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00040273	Pořízení 5 ks bezemisních elektrobusů pro MHD Hodonín	Not terminated	ČSAD Hodonín a.s.	14. 01. 2027 12:00
+Detail	N006/26/V00029056	Výzva k poskytnutí plnění č. 1/2026 k RD MO 765018/2025-2230 - rekvalifikační kurz: Technik/technička BOZP (39-004-M), Brno	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00038857	Optický koherenční tomograf	Not terminated	Krajská nemocnice T. Bati, a. s.	06. 01. 2027 09:00
+Detail	N006/26/V00041204	Rekonstrukce domu č. p. 319 – Rybitví	Awarded	Obec Rybitví	
+Detail	N006/26/V00033310	Stavební úpravy 1.NP Biskupského gymnázia, Základní školy a Mateřské školy Bohosudov, Koněvova 100, Krupka – II.	Awarded	Biskupství litoměřické	09. 11. 2026 12:00
+Detail	N006/26/V00040904	Úprava experimentálních výhonů v ř.km 733,4 – 734,8 Labe – zhotovitel stavby	Not terminated	Ředitelství vodních cest ČR	21. 01. 2027 10:00
+Detail	N006/26/V00037967	ÚP ČR – Svitavy – rekonstrukce střechy včetně výměny klempířských prvků a nových podhledů, Bezručova 2055/13 – projektová dokumentace a autorský dozor	Cancelled	Úřad práce České republiky	10. 12. 2026 09:00
+Detail	N006/26/V00041121	Architektonické a grafické zpracování výstavy Síla slova	Not terminated	Památník národního písemnictví	18. 01. 2027 10:00
+Detail	N006/23/V00000782	ADIS - podpora, údržba a vývoj 2023 - 2027	Awarded	Generální finanční ředitelství	25. 04. 2023 10:00
+Detail	N006/26/V00040681	Fotovoltaická elektrárna Roztoky	Not terminated	Obec Roztoky	07. 01. 2027 11:00
+Detail	N006/25/V00022187	Projekt chodníkového tělesa "Šenk"	Awarded	Obec Lichnov	24. 07. 2025 10:00
+Detail	N006/26/V00024900	CSS Tloskov – nákup mikrobusu pro přepravu klientů	Cancelled	Centrum sociálních služeb Tloskov	20. 08. 2026 08:00
+Detail	N006/26/V00007840	DOSTAVBA VODOVODU A SPLAŠKOVÉ KANALIZACE MRÁKOTÍN	Termination of performance	Obec Mrákotín	
+Detail	N006/26/V00026595	Regenerace sídliště 9. května Jeseník - V. etapa	Awarded	Město Jeseník	07. 09. 2026 13:00
+Detail	N006/26/V00031902	Rekonstrukce zastávky MHD – Jesničánky točna, směr do centra	Awarded	Statutární město Pardubice	13. 10. 2026 09:00
+Detail	N006/26/V00035894	26-053.2 Vepřová dušená šunka – pořízení a ochraňování	Cancelled	Správa státních hmotných rezerv	21. 12. 2026 10:00
+Detail	N006/26/V00033613	UL_Konverze rozvodů Vnější Město	Not terminated	ČEZ Teplárenská, a.s.	07. 01. 2027 10:00
+Detail	N006/25/V00033417	(DE-M-34) B2B gateway, developerský portál a FE a BE Frameworks	Awarded	Ministerstvo práce a sociálních věcí	
+Detail	N006/26/V00000789	Bezpečnostní řešení pro mailovou komunikaci	Not terminated	Centrum pro zjišťování výsledků vzdělávání	12. 01. 2027 10:00
+Detail	N006/26/V00038148	TECHNICKÝ SYSTÉMOVÝ INTEGRÁTOR PRO EKOSYSTÉM ADMS	Not terminated	ČEZ Distribuce, a. s.	
+Detail	N006/26/V00005794	Demolice objektu v areálu školy a následná výstavba nového objektu pro Dětskou skupinu, včetně propojovacích krčků, výstavba tělocvičny a družiny při ZŠ v Černilově	Not terminated	OBEC ČERNILOV	29. 04. 2026 10:00
+Detail	N006/26/V00026870	Pojištění majetku a odpovědnosti za škodu Zlínského kraje a jeho organizací	Not terminated	Zlínský kraj	
+Detail	N006/26/V00030478	Pořízení licencí CISCO VPN	Awarded	Česká správa sociálního zabezpečení	05. 11. 2026 12:00
+Detail	N006/26/V00031271	20-26 Instalace venkovních žaluzií BD Glinkova 13-17 a Richtrova 1-5 Brno-Kohoutovice	Cancelled	Statutární město Brno	19. 10. 2026 14:00
+Detail	N006/25/V00016689	202508 - Silnice II/294 Rokytnice nad Jizerou včetně humanizace II	Awarded	Město Rokytnice nad Jizerou	
+Detail	N006/26/V00039262	RD - Servisní práce, údržba a opravy vozidel Škoda a VW pro oblast JIH	Awarded	Ministerstvo obrany	14. 12. 2026 09:00
+Detail	N006/26/V00030723	Nový Kramolín - místní komunikace - obytná zóna	Awarded	Obec Nový Kramolín	
+Detail	N006/26/V00040666	Technická podpora a provoz serverové infrastruktury	Not terminated	Centrum pro zjišťování výsledků vzdělávání	08. 01. 2027 10:00
+Detail	N006/24/V00002914	„ÚP ČR – KrP Olomouc – vyhrazená veřejná zakázka na zajištění obsluhy vrátnice pro Krajskou pobočku v Olomouci“	Termination of performance	Úřad práce České republiky	05. 03. 2024 06:00
+Detail	N006/26/V00039657	Dětské hřiště za OK Centrem	Not terminated	Městský obvod Pardubice V	11. 01. 2027 11:30
+Detail	N006/26/V00039605	RD - Opravy, servisní práce a údržba odtahových přívěsů ADAM	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00023618	Pardubice, Semtín – revitalizace objektů CPO - PD	Not terminated	Ministerstvo obrany	14. 01. 2027 09:00
+Detail	N006/26/V00036346	Stavební úpravy a udržovací práce č.p. 228, Prášily - Nová Hůrka (zázemí strážní služby NPŠ)	Awarded	Správa Národního parku Šumava	27. 11. 2026 08:00
+Detail	N006/26/V00033860	Modernizace budovy SEV Stožec_stavební část II.	Not terminated	Správa Národního parku Šumava	08. 01. 2027 08:00
+Detail	N006/26/V00034937	SEZ - Sanace bývalé Divize 500 v Dolní oblasti společnosti VÍTKOVICE, a.s.	Not terminated	Ministerstvo financí	25. 01. 2027 10:00
+Detail	N006/26/V00014775	Moravská Třebová – budova č. 6, učební blok – rekonstrukce	Not terminated	Ministerstvo obrany	29. 01. 2027 09:00
+Detail	N006/26/V00027053	Provedení servisní prohlídky na 2 ks teleskopických manipulátorů	Termination of performance	Ministerstvo obrany	03. 09. 2026 07:00
+Detail	N006/26/V00033786	„V 00898 – bytové domy Tachov – nové vyhlášení“	Not terminated	URBANITY Development Tachov s.r.o.	20. 01. 2027 10:00
+Detail	N006/26/V00029268	Posouzení ACR/PCR pro provoz letounu Globemaster III	Termination of performance	Ministerstvo obrany	22. 09. 2026 07:00
+Detail	N006/26/V00008985	BSAE EPR II	Not terminated	ČEZ, a. s.	31. 12. 2026 10:00
+Detail	N006/26/V00039642	„Povodňová škoda na silnici č. II/468 Třinec, CRR 142250“	Not terminated	Správa silnic Moravskoslezského kraje, příspěvková organizace	07. 01. 2027 08:00
+Detail	N006/26/V00029960	Provedení roční kontroly, revize a oprav technologií PHM	Termination of performance	Ministerstvo obrany	29. 09. 2026 07:00
+Detail	N006/26/V00039940	Poskytnutí investičního úvěru pro městys Višňové	Awarded	Městys Višňové	
+Detail	N006/26/V00041183	PD, dozor projektanta, koordinátor BOZP po dobu přípravy stavby a inženýrská činnost pro stavbu: „Silnice III/4732 Bruzovice“	Not terminated	Správa silnic Moravskoslezského kraje, příspěvková organizace	15. 01. 2027 10:00
+Detail	N006/26/V00032369	Telekomunikační služby - zřízení veřejného Internetu - přístupový bod Olomouc	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00039413	Cementárna Mokrá – obnova kolejí č. 109, 111, 113 a 115	Not terminated	Heidelberg Materials CZ, a.s.	28. 12. 2026 10:00
+Detail	N006/26/V00038173	MZK - MODERNIZACE OSVĚTLENÍ - STUDOVNY, KANCELÁŘE A PROSTORY SUTERÉNU	Cancelled	Moravská zemská knihovna v Brně	04. 01. 2027 13:00
+Detail	N006/26/V00032325	Herálec – práce v lese 2027-2031	Awarded	Obec Herálec	06. 11. 2026 09:00
+Detail	N006/26/V00040032	Parkovací stání Nerudova v Hranicích	Not terminated	Město Hranice	08. 01. 2027 11:00
+Detail	N006/26/V00037511	Opravy a údržba trezorů, sejfů, skříňových trezorů a trezorových dveří	Cancelled	Ministerstvo obrany	03. 12. 2026 10:00
+Detail	N006/26/V00035418	UPT-VZ-26-04 Zajištění stravovacích služeb	Awarded	Ústav přístrojové techniky AV ČR, v. v. i.	25. 11. 2026 09:00
+Detail	N006/26/V00038528	J199 - PODMIŇUJÍCÍ TECHNICKÉ ÚPRAVY PRO MOŽNOST REALIZACE F115	Not terminated	ČEZ, a. s.	
+Detail	N006/26/V00015590	Úklidové služby ETE	Not terminated	ČEZ, a. s.	
+Detail	N006/26/V00027865	Servisní prohlídka IVECO CROSSWAY	Termination of performance	Ministerstvo obrany	10. 09. 2026 07:00
+Detail	N006/26/V00021586	Oprava místních komunikací 2026	Termination of performance	Obec Krhová	27. 07. 2026 15:00
+Detail	N006/26/V00041176	Vyhlídka přes hranice	Awarded	Obec Červená Voda	
+Detail	N006/26/V00032144	"Lechovice - Chodník směr Práče"	Awarded	Obec Lechovice	
+Detail	N006/26/V00039194	Zajištění licencí Microsoft 365 pro PO	Not terminated	Statutární město Havířov	26. 01. 2027 08:00
+Detail	N006/25/V00041814	"Rekonstrukce vodovodního řadu"	Termination of performance	Obec Lechovice	
+Detail	N006/26/V00038474	Poskytování právních služeb NTM	Not terminated	Národní technické muzeum	14. 12. 2026 14:00
+Detail	N006/26/V00040984	VZ_48_Nákup služby – Odstranění nebezpečného odpadu z jímky mycího zařízení	Not terminated	Ministerstvo obrany	20. 01. 2027 09:00
+Detail	N006/26/V00006218	Transporty uměleckých děl a předmětů pro výstavu s názvem “Anna Jagellonská“	Awarded	Národní galerie v Praze	10. 04. 2026 10:00
+Detail	N006/25/V00007653	RD - Opravy podvozků vozidel T815 různých modifikací	Termination of performance	Ministerstvo obrany	26. 03. 2025 07:00
+Detail	N006/26/V00036462	Hradec Králové - sklady Vážní ulice - výstavba přístřešků na parkování techniky	Not terminated	Ministerstvo obrany	22. 12. 2026 09:00
+Detail	N006/26/V00041180	RZ Sloup - Oprava koupelen v suterénu	Not terminated	Středisko společných činností AV ČR, v. v. i.	05. 01. 2027 10:00
+Detail	N006/26/V00041181	DP 26225017298	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00023750	MT-GP-TA Horní Světlá u Bradáčova - dělení pozemku parc. č. 28/2	Termination of performance	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/26/V00023755	MT-GP-TA Soběslav - dělení pozemku parc. č. 1421	Termination of performance	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/26/V00038060	Implementace Informačního systému pro koordinaci veřejnosprávních kontrol II	Not terminated	Ministerstvo financí	12. 01. 2027 10:00
+Detail	N006/26/V00029113	MT-ZP-TA Jistebnice - ocenění majetku v k.ú. Jistebnice	Termination of performance	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/25/V00041889	Úklidové služby KE	Awarded	ČEZ, a. s.	
+Detail	N006/26/V00041177	DP 26225015860	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00030786	MT-ZP-TA-Březnice u Bechyně-ocenění majetku k.ú. v Březnice u Bechyně	Termination of performance	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/26/V00041053	Úprava křižovatky ulic Zámecké a B. Smetany v Nové Včelnici	Not terminated	Město Nová Včelnice	19. 01. 2027 10:00
+Detail	N006/25/V00041885	Polytechbus – iDZ Praha	Awarded	Hospodářská komora hlavního města Prahy	14. 01. 2026 10:00
+Detail	N006/26/V00030871	MT-ZP-TA-Soběslav-ocenění pozemku parc.č. 1389/1 v k.ú. Soběslav	Termination of performance	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/26/V00040622	Objednávka č. 14 k RD 149/2026-SEV	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00030987	MT-ZP-TA-Soběslav-ocenění majetku pozemek parc.č. 2317 v k.ú. Soběslav	Termination of performance	Úřad pro zastupování státu ve věcech majetkových	
+Detail	N006/26/V00041173	DP 26225015373	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040621	Objednávka č. 13 k RD 149/2026-SEV	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00036413	Zakoupení dvou bezpečnostních klíčových trezorů s elektronickou evidencí pro GnŘ	Termination of performance	Národní památkový ústav	
+Detail	N006/26/V00037243	Uzavření rámcové dohody na poskytování služeb v souvislosti s pořízením leteckých měřických snímků ČR v letech 2027 a 2028	Not terminated	Český úřad zeměměřický a katastrální	12. 01. 2027 10:00
+Detail	N006/26/V00041172	DP 26225014484	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00036345	Kaple sv. Václava	Awarded	Obec Hybrálec	
+Detail	N006/26/V00041170	NKP SZ Hluboká, oprava povrchu kazetových podlah v prohlídkových trasách, 2. etapa	Awarded	Národní památkový ústav	
+Detail	N006/26/V00035039	Kancelářské potřeby 3-2026	Awarded	Knihovna a tiskárna pro nevidomé K. E. Macana	
+Detail	N006/26/V00041171	DP 26225012259	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00022690	FZŠ – dodávka 1 kusu – Vyprošťovací automobil pro HZS HKK	Termination of performance	Hasičský záchranný sbor Královéhradeckého kraje	
+Detail	N006/26/V00035862	DNS - Kategorie č. I - Dodávky zatavovacích misek a příslušenství - Výzva č.10	Awarded	Zařízení služeb pro Ministerstvo vnitra	
+Detail	N006/24/V00030478	DNS- Léčivé přípravky a doplňky stravy	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00033199	Licence software - Camelot 2027	Awarded	Knihovna a tiskárna pro nevidomé K. E. Macana	29. 10. 2026 23:59
+Detail	N006/26/V00033200	Licence software - digitální knihovna Biblio 2027	Awarded	Knihovna a tiskárna pro nevidomé K. E. Macana	29. 10. 2026 23:59
+Detail	N006/26/V00041169	DP 26225008269	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040981	SPS 0514 – Zpracování PD na opravu komunikace a odstavné plochy	Not terminated	Ministerstvo obrany	11. 01. 2027 10:00
+Detail	N006/26/V00041165	DP 26225007716	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00022786	Svoz odpadu pro obce ze Společenství obcí Žďársko	Not terminated	Městys Vojnův Městec	26. 10. 2026 10:00
+Detail	N006/25/V00034434	RÁMCOVÁ DOHODA - STRAVOVACÍ POUKÁZKY NA ROKY 2025 - 2026	Termination of performance	Ministerstvo obrany	22. 10. 2025 07:00
+Detail	N006/26/V00041163	Vulnerabilita skenů	Awarded	Úřad pro civilní letectví	
+Detail	N006/26/V00035720	26-137 Nákup vozidel	Cancelled	Správa státních hmotných rezerv	21. 12. 2026 08:00
+Detail	N006/26/V00039712	Technická podpora Rezervačního systému služebních vozidel FS, jeho aktualizace a úpravy 2027-2030	Cancelled	Generální finanční ředitelství	14. 12. 2026 08:30
+Detail	N006/26/V00039920	Stezka pro cyklisty a chodce podél II/345, Sobíňov-Ždírec nad Doubravou	Not terminated	Obec Sobíňov	06. 01. 2027 10:00
+Detail	N006/26/V00039160	7. výzva stravovací poukázky	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00038265	6. výzva k opravě dodávkových a osobních vozidel	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00041162	DP 26225004522	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00035863	5. výzva k opravě a údržbě osobních a dodávkových vozidel	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00035583	Odvoz a likvidace směsného, komunálního a tříděného odpadu ze stanic HZS hl. m. Prahy 2027-2029	Awarded	Hasičský záchranný sbor hlavního města Prahy	30. 11. 2026 08:00
+Detail	N006/26/V00017011	KAPLE LORETA - NÁHRADA KONSTRUKCE STŘECHY	Awarded	Městys Podhradí	
+Detail	N006/25/V00004743	RD na Odvoz a likvidace nebezpečného odpadu, odpadu a zpětného odběru od 1.4.2025 - 31.3.2027.	Awarded	Ministerstvo obrany	26. 02. 2025 08:00
+Detail	N006/26/V00017601	Vybudování turistické stezky Mezní Louka - Mezná	Awarded	Správa Národního parku České Švýcarsko	06. 07. 2026 10:00
+Detail	N006/26/V00035859	6. výzva k RD stravovacím poukázkám	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00034456	Hasicí přístroje	Termination of performance	Ministerstvo obrany	03. 11. 2026 07:00
+Detail	N006/26/V00041161	DP 26225002843	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00017652	KAPLE LORETA - SANACE SKALNÍHO SVAHU	Awarded	Městys Podhradí	
+Detail	N006/26/V00028465	Zázemí volejbalových kurtů, třída Masarykova, Broumov	Cancelled	MĚSTO BROUMOV	23. 09. 2026 10:00
+Detail	N006/26/V00034421	18. výzva k likvidaci odpadů ze stravovacího zařízení	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00039158	Dodávka 50 ks výpočetní techniky z RD HZS Praha I./2026	Awarded	Hasičský záchranný sbor hlavního města Prahy	
+Detail	N006/26/V00033766	Odpadkový koš	Termination of performance	Ministerstvo obrany	27. 10. 2026 07:00
+Detail	N006/25/V00007936	Rámcová dohoda na praní a chemické čištění prádla 2025 - 2027.	Awarded	Ministerstvo obrany	24. 03. 2025 08:00
+Detail	N006/26/V00041160	Dodávka a montáž mobilního plachtového hangáru pro leteckou techniku	Not terminated	LOM PRAHA s.p.	08. 01. 2027 10:00
+Detail	N006/26/V00032709	Navigační přístoj	Termination of performance	Ministerstvo obrany	22. 10. 2026 07:00
+Detail	N006/26/V00041159	DP 26225001896	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00036868	Nákup licencí videokonferenční platformy	Not terminated	Národní bezpečnostní úřad	12. 01. 2027 09:00
+Detail	N006/25/V00017189	Rámcová dohoda na provádění elektro revizí v letech 2025-2028.	Awarded	Ministerstvo obrany	05. 06. 2025 08:00
+Detail	N006/26/V00039644	VZMR - 91/2026 - RD Údržba bazénu ŠVZ Strážiště	Not terminated	Ministerstvo obrany	05. 01. 2027 09:00
+Detail	N006/26/V00039558	PD a dozor projektanta pro stavbu: „Silnice III/46427 Studénka, ul. Nádražní”	Not terminated	Správa silnic Moravskoslezského kraje, příspěvková organizace	17. 12. 2026 08:00
+Detail	N006/26/V00041158	DP 26225000710	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041007	Pořízení ročního předplatného produktu VMware vSphere Foundation pro IBC MSK	Not terminated	Hasičský záchranný sbor Moravskoslezského kraje	07. 01. 2027 09:00
+Detail	N006/26/V00037326	Termokamera - velká - 2ks	Awarded	Hasičský záchranný sbor hlavního města Prahy	02. 12. 2026 08:00
+Detail	N006/26/V00030742	Dodávka a instalace nabíjecích stanic pro elektromobily na parkovišti P5	Cancelled	ZOO a zámek Zlín - Lešná, příspěvková organizace	20. 10. 2026 10:00
+Detail	N006/26/V00041157	DP 26225000708	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00007265	Rámcová dohoda na provádění revizí a oprav hasících přístrojů v letech 2026-2028.	Awarded	Ministerstvo obrany	26. 03. 2026 08:00
+Detail	N006/26/V00015904	Rámcová dohoda na provádění výměny nezávislých topení u techniky TATRA v letech 2026-2028.	Awarded	Ministerstvo obrany	08. 06. 2026 07:00
+Detail	N006/26/V00036232	Nákup 2 ks tabletů	Awarded	Hasičský záchranný sbor hlavního města Prahy	
+Detail	N006/26/V00041155	DP 26225000705	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00038843	19. výzva k odvozu odpadů ze stravovacího zařízení	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040210	Studie proveditelnosti pro projekt "Modernizace výuky informačních technologií III"	Awarded	Moravskoslezský kraj	
+Detail	N006/26/V00019401	Rámcová dohoda na kurz bezpečné jízdy vozidel nad 3,5 t v letech 2026-2029.	Awarded	Ministerstvo obrany	02. 07. 2026 07:00
+Detail	N006/26/V00041153	Třemošná Luční ulice - chodníky pro pěší - etapa I	Awarded	Město Třemošná	
+Detail	N006/26/V00041152	DP 25225017474	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041025	5. výzva na opravu autobusu	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041089	Dodávka zemního plynu na období 1.1.2027 - 31.12.2028	Awarded	Město Heřmanův Městec	
+Detail	N006/26/V00038817	Rekonstrukce bytu č.4 objektu Kamenná 402/11, Jablonec nad Nisou	Not terminated	Statutární město Jablonec nad Nisou	15. 12. 2026 10:00
+Detail	N006/26/V00036404	Mobilní telekomunikační služby pro VTÚ	Awarded	Vojenský technický ústav, s.p.	
+Detail	N006/26/V00040957	Dodávka oplocenkových dílů a impregnovaných kůlů a neimpregnovaných sloupků pro Správu NP Šumava v roce 2027	Not terminated	Správa Národního parku Šumava	19. 01. 2027 08:00
+Detail	N006/26/V00041014	Navýšení kapacity MŠ Palackého v Jablonci nad Nisou – zahrada MŠ	Planned	Statutární město Jablonec nad Nisou	
+Detail	N006/26/V00041150	DP 25225016945	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00035329	Rámcová dohoda na provedení servisních prohlídek speciálních skříní, digestoří a lednic ve stacionární chemické laboratoři v letech 2026-2028.	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00031113	Nákup 80 ks výjezdových tabletů	Awarded	Hasičský záchranný sbor hlavního města Prahy	
+Detail	N006/26/V00041148	DP 25225016941	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040702	ÚP Plzeň – rekonstrukce Purkyňova pavilonu	Not terminated	Úřad pro zastupování státu ve věcech majetkových	07. 01. 2027 09:30
+Detail	N006/26/V00033872	Zajištění procesů elektronických aukcí a souvisejících činností	Awarded	Moravskoslezský kraj	26. 10. 2026 10:00
+Detail	N006/26/V00032778	Pozáruční servis - full paušál - počítačový tomograf	Awarded	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	19. 10. 2026 10:00
+Detail	N006/26/V00041146	DP 25225016862	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040740	Konzultačně-výzkumné a vývojové služby v oblasti Computer Vision a digitálního zpracování obrazu a videozáznamů	Not terminated	Centrum výzkumu Řež s.r.o.	14. 01. 2027 10:00
+Detail	N006/26/V00038793	TR Mladá Boleslav obnova R 110kV, DPCZ_PD	Not terminated	ČEZ Distribuce, a. s.	
+Detail	N006/26/V00026367	Nákup přenosných počítačů a dalšího vybavení pro uživatele II.	Cancelled	Energetický regulační úřad	09. 10. 2026 10:00
+Detail	N006/26/V00041141	DP 25225015605	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00027560	Provedení opravy - buňka převozná	Termination of performance	Ministerstvo obrany	16. 09. 2026 08:00
+Detail	N006/26/V00041139	DP 25225014057	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00019787	Technické zabezpečení nového objektu ZÚ ČR ve Washingtonu	Awarded	Ministerstvo zahraničních věcí	
+Detail	N006/26/V00034026	Betonové patky ke geodetickým bodům na měřickou sezónu 2027.	Awarded	Zeměměřický úřad	
+Detail	N006/26/V00011506	Kozlov - demolice čerpací stanice	Awarded	Armádní Servisní, příspěvková organizace	19. 05. 2026 10:00
+Detail	N006/26/V00041138	DP 25225012844	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00029474	Nákup licencí Citrix Universal Hybrid Multi-Cloud na tří roky	Awarded	Ministerstvo zahraničních věcí	19. 10. 2026 10:00
+Detail	N006/26/V00035216	Výzva č. 10 Odvoz a odstranění nebezpečného odpadu	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00041137	DP 25225013827	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00041134	DP 25225013648	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00013137	ÚzP v Kadani - rekonstrukce plynové kotelny	Awarded	Generální finanční ředitelství	26. 05. 2026 10:00
+Detail	N006/26/V00039390	Mapování geograficky nepůvodních dřevin na území NP České Švýcarsko	Not terminated	Správa Národního parku České Švýcarsko	11. 01. 2027 13:00
+Detail	N006/26/V00001085	Výstavba cyklostezky Střítež nad Bečvou – Vidče	Awarded	Obec Vidče	23. 02. 2026 10:00
+Detail	N006/26/V00011881	Rámcová dohoda na zajištění správy a servisu dobíjecích stanic na území hl. m. Prahy v rámci parkovacích ploch a garáží ve správě TSK - II	Awarded	Technická správa komunikací hl. m. Prahy, a.s.	12. 06. 2026 10:00
+Detail	N006/26/V00040577	Hala chemického materiálu CM Krnov II	Not terminated	Správa silnic Moravskoslezského kraje, příspěvková organizace	22. 01. 2027 08:00
+Detail	N006/26/V00041133	DP 25225011060	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040104	MS Praha - zpracování dokumentace zdolávání požárů, JANM	Awarded	Městský soud v Praze	15. 12. 2026 08:00
+Detail	N006/25/V00038631	Snížení energetické náročnosti budovy radnice MČ Praha 15 – zateplení objektu	Awarded	Městská část Praha 15	12. 01. 2026 14:00
+Detail	N006/26/V00040321	Rekonstrukce malé vodní nádrže na parcele č. 1263/129 (nádrž č. 1)	Awarded	Obec Sruby	
+Detail	N006/26/V00041132	DP 25225011058	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00038482	Nákup výpočetní techniky 2026/06	Awarded	Národní divadlo	
+Detail	N006/26/V00039648	Ostrov 13 - výměna pískového filtru ČOV	Cancelled	Krajské ředitelství policie Ústeckého kraje	16. 12. 2026 08:30
+Detail	N006/26/V00037911	objednávka č. 66 k RD 312/2025-MA	Termination of performance	Ministerstvo obrany	
+Detail	N006/26/V00040847	8660 - 6. DP k RD č. 26105002264 na praní a čistění prádla včetně žehlení nebo mandlování, platnost do 31.08.2026	Awarded	Ministerstvo obrany	
+Detail	N006/26/V00040688	Vývoj a rozvoj mobilní aplikace GEERIDE	Not terminated	TECHNOLOGIES FOR FREERIDE s.r.o.	29. 12. 2026 10:00
+Detail	N006/26/V00037302	objednávka č. 65 k RD 312/2025-MA	Termination of performance	Ministerstvo obrany	
+LOAD ANOTHER 50
+Page
+1
+...
+Page
+8
+Page
+9
+Page
+10
+Page
+11
+...
+Page
+5785
+NEN System User Support
+ServiceDesk
++420 272 680 985
++420272680985
+
+Mon - Fri | 06:00 - 18:00
+
+6:00-18:00 on working days. The call is charged at the national rate per minute according to your tariff.
+hotline@nipez.cz
+Useful Information
+TRAINING OFFERS
+INFORMATION ABOUT PERSONAL DATA PROCESSING
+USER MANUALS
+FREQUENTLY ASKED QUESTIONS
+ACCESSIBILITY STATEMENT
+STATISTICAL INFORMATION
+Important Links
+ZAKÁZKY GOV
+NEN TEST ENVIRONMENT
+PUBLIC PROCUREMENT PORTAL
+OFFICIAL JOURNAL OF THE EU
+PUBLIC PROCUREMENT JOURNAL
+INFORMATION SYSTEM ON PUBLIC PROCUREMENT
+LIST OF APPROVED ECONOMIC OPERATORS
+SIGNING AND ENCRYPTION ADD-ONS
+
+2022 © The Ministry of Regional Development • The information is provided in accordance with Act No. 106/1999 Coll., on free access to information.
+
+Version NEN 2.3, HMTL5
+
+Can we store some cookies?
+
+What does is it mean? Cookies are small data files that are used, for example, to remember your settings and interests on our website, or to improve it. We need your consent to store various types of cookies. The website will function even without your consent, but with it, it will work slightly better.
+
+ACCEPT ALLREFUSE ALL
+ADVANCED SETTINGS
