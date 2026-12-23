@@ -1,6 +1,6 @@
 Zdroj: e-zakazky
 URL: https://www.e-zakazky.cz/verejne-zakazky
-Staženo: 2026-12-22T14:28:38.901923+00:00
+Staženo: 2026-12-23T14:11:31.102430+00:00
 ------------------------------------------------------------
 info@zadavatel.cz  Facebook
 Registrovat se Přihlásit se 
@@ -62,6 +62,30 @@ Předp. cena	 
 	
 		 
   
+	" Oprava chodníků - autobusová zastávka - úsek C a Oprava chodníků - Ulice Dědinská - úsek D"	Obec Rudice	00280895	Poptávkové řízení	Stavební práce	 	 	Neuvedeno	
+
+  
+	" Oprava chodníků - průtah- úsek A a Oprava chodníků - průtah - úsek B"	Obec Rudice	00280895	Poptávkové řízení	Stavební práce	 	 	Neuvedeno	
+
+  
+	VO ul. Tlustého, Elznicova	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
+
+Kvalifikace v souladu se zákonem
+
+
+  
+	Veřejné osvětlení U Dobré Vody, Bratří Karpíšků a 5. května	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
+
+  
+	Oprava místních komunikací ve Smržovce 2027	Město Smržovka	00262579	Zakázka malého rozsahu	Stavební práce	23. 12. 2026	5. 2. 2027	2 069 388,56 Kč	
+
+  
+	Restaurátorská obnova varhan v kostele svatého Jakuba v Brně v rámci projektu Interreg – kód projektu 403402G704, název projektu Sakrálne mosty Slovenska a Česka	Římskokatolická farnost u kostela sv. Jakuba, Brno	64326314	Zjednodušené podlimitní řízení	Služby	22. 12. 2026	11. 1. 2027	4 800 000,00 Kč	
+
+Obchodní smlouvy bez zbytečných rizik
+
+
+  
 	Výroba a dodávka exponátů a technologického vybavení expozice Harmonie vody, včetně související výrobní dokumentace, dopravy, instalace a zprovoznění	Techmania Science Center o.p.s.	26396645	Otevřené řízení	Dodávky	23. 12. 2026	19. 2. 2027	Neuvedeno	
 
   
@@ -70,7 +94,7 @@ Předp. cena	 
   
 	FVE Teplo Braňany a FVE bytové domy Braňany (Design & Build)	Obec Braňany	00265845	Otevřené řízení	Dodávky	18. 12. 2026	7. 1. 2027	14 505 000,00 Kč	
 
-Kvalifikace v souladu se zákonem
+Novelizace stavebního zákona
 
 
   
@@ -81,31 +105,7 @@ Kvalifikace v souladu se zákonem
 
   
 	SMARTNET – Nákup stožárů	Technické sítě Brno, akciová společnost	25512285	Otevřené řízení	Dodávky	21. 12. 2026	 	Neuvedeno	
-
-Obchodní smlouvy bez zbytečných rizik
-
-
-  
-	Automatická etiketovačka	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	22. 12. 2026	25. 1. 2027	Neuvedeno	
-
-  
-	ČOV – odvodňovací lis	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	22. 12. 2026	25. 1. 2027	Neuvedeno	
-
-  
-	Lahůdky – kutr a balící linka	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	22. 12. 2026	25. 1. 2027	Neuvedeno	
-
-Novelizace stavebního zákona
-
-
-  
-	Samoobslužná pokladna	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	22. 12. 2026	25. 1. 2027	Neuvedeno	
-
-  
-	Manipulační technika	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	22. 12. 2026	25. 1. 2027	Neuvedeno	
-
-  
-	Sběr, přeprava a odstraňování odpadu od 2027	Městys Doubravník	00294268	Zakázka malého rozsahu	Služby	 	 	1 001 510,00 Kč	
-Stránka 1 z 170 (2029 položek)12345. . .170
+Stránka 1 z 170 (2034 položek)12345. . .170
 Copyright © 2026 OTIDEA CZ s.r.o. Verze elektronického nástroje: 4.0
 Obchodní podmínky | GDPR | Manuál dodavatel | Prohlášení
 Chatovat s AI asistentem
