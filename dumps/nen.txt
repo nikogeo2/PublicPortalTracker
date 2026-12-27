@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-12-26T13:35:22.033843+00:00
+Staženo: 2026-12-27T13:48:09.057866+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,9 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00028944	Snížení energetické náročnosti gastroprovozu - Základní škola Bechyně, Školní 293 – dodávka vzduchotechniky	Awarded	Základní škola Bechyně, Školní 293	12. 10. 2026 12:00
+Detail	N006/26/V00041316	2.část II.etapy rekonstrukce Velkého mlýna - Zateplení střešních konstrukcí vč. osazení střešních vikýřů	Not terminated	Spolek Velký mlýn	14. 01. 2027 10:00
+Detail	N006/26/V00041315	Pořízení velkokapacitního stanu pro kulturní, společenské a sportovní akce	Awarded	Svazek obcí Lišovsko	
 Detail	N006/26/V00032271	Poskytování drobných oprav a údržby budovy a areálu OI ČIŽP Ústí nad Labem	Awarded	Česká inspekce životního prostředí	01. 12. 2026 10:00
 Detail	N006/26/V00041204	Rekonstrukce domu č. p. 319 – Rybitví	Awarded	Obec Rybitví	
 Detail	N006/26/V00023303	IS pro profesionální MS, LMS a OBS	Not terminated	Český hydrometeorologický ústav	
@@ -56,7 +59,6 @@ Detail	N006/25/V00027460	KNTB, a.s. – Budova 25 – Stavební úpravy únikov�
 Detail	N006/26/V00040892	Dodávka serverů pro testovací a vývojové prostředí	Not terminated	Ministerstvo spravedlnosti	30. 12. 2026 11:00
 Detail	N006/26/V00040907	Pronájem serverů	Not terminated	Ministerstvo spravedlnosti	30. 12. 2026 11:00
 Detail	N006/26/V00037973	Výměna střešních oken na LO6	Not terminated	Rehabilitační ústav Kladruby	09. 12. 2026 10:00
-Detail	N006/26/V00028944	Snížení energetické náročnosti gastroprovozu - Základní škola Bechyně, Školní 293 – dodávka vzduchotechniky	Awarded	Základní škola Bechyně, Školní 293	12. 10. 2026 12:00
 Detail	N006/26/V00041180	RZ Sloup - Oprava koupelen v suterénu	Not terminated	Středisko společných činností AV ČR, v. v. i.	08. 01. 2027 10:00
 Detail	N006/26/V00030442	Destinační marketingová kampaň na palubách a online kanálech letecké společnosti American Airlines	Awarded	Česká centrála cestovního ruchu - CzechTourism	
 Detail	N006/26/V00000129	EPC Rožnov pod Radhoštěm	Awarded	Město Rožnov pod Radhoštěm	
@@ -537,8 +539,6 @@ Detail	N006/26/V00026605	Oprava přívěsů (D04-04)	Termination of performance	
 Detail	N006/26/V00034348	RD na nákup airsoftových granátů v letech 2026-2027	Awarded	Ministerstvo obrany	28. 10. 2026 18:00
 Detail	N006/26/V00040598	Opravy, servis a údržba vozidel zn. LAND ROVER	Not terminated	Ministerstvo vnitra	26. 01. 2027 09:00
 Detail	N006/26/V00036050	RD na nákup kuchyňských elektrospotřebičů	Awarded	Ministerstvo obrany	12. 11. 2026 08:00
-Detail	N006/26/V00019182	Opravy chodníků Soběslav 2026	Termination of performance	Město Soběslav	
-Detail	N006/26/V00036628	Nákup kuchyňského vybavení pro VK Vyškov	Termination of performance	Vojenská lázeňská a rekreační zařízení, příspěvková organizace	24. 11. 2026 12:00
 LOAD ANOTHER 50
 Page
 1
@@ -553,7 +553,7 @@ Page
 11
 ...
 Page
-5786
+5787
 NEN System User Support
 ServiceDesk
 +420 272 680 985
