@@ -1,6 +1,6 @@
 Zdroj: e-zakazky
 URL: https://www.e-zakazky.cz/verejne-zakazky
-Staženo: 2026-12-27T13:48:25.887410+00:00
+Staženo: 2026-12-28T17:04:55.395082+00:00
 ------------------------------------------------------------
 info@zadavatel.cz  Facebook
 Registrovat se Přihlásit se 
@@ -62,16 +62,19 @@ Předp. cena	 
 	
 		 
   
+	EPS pro dům čp. 2761, ul. Vídeňská, Tábor	Město Tábor	00253014	Zakázka malého rozsahu	Stavební práce	28. 12. 2026	11. 1. 2027	Neuvedeno	
+
+  
 	" Oprava chodníků - autobusová zastávka - úsek C a Oprava chodníků - Ulice Dědinská - úsek D"	Obec Rudice	00280895	Poptávkové řízení	Stavební práce	 	 	Neuvedeno	
 
   
 	" Oprava chodníků - průtah- úsek A a Oprava chodníků - průtah - úsek B"	Obec Rudice	00280895	Poptávkové řízení	Stavební práce	 	 	Neuvedeno	
 
-  
-	VO ul. Tlustého, Elznicova	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
-
 Kvalifikace v souladu se zákonem
 
+
+  
+	VO ul. Tlustého, Elznicova	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
 
   
 	Veřejné osvětlení U Dobré Vody, Bratří Karpíšků a 5. května	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
@@ -79,11 +82,11 @@ Kvalifikace v souladu se zákonem
   
 	Oprava místních komunikací ve Smržovce 2027	Město Smržovka	00262579	Zakázka malého rozsahu	Stavební práce	23. 12. 2026	5. 2. 2027	2 069 388,56 Kč	
 
-  
-	Restaurátorská obnova varhan v kostele svatého Jakuba v Brně v rámci projektu Interreg – kód projektu 403402G704, název projektu Sakrálne mosty Slovenska a Česka	Římskokatolická farnost u kostela sv. Jakuba, Brno	64326314	Zjednodušené podlimitní řízení	Služby	22. 12. 2026	11. 1. 2027	4 800 000,00 Kč	
-
 Obchodní smlouvy bez zbytečných rizik
 
+
+  
+	Restaurátorská obnova varhan v kostele svatého Jakuba v Brně v rámci projektu Interreg – kód projektu 403402G704, název projektu Sakrálne mosty Slovenska a Česka	Římskokatolická farnost u kostela sv. Jakuba, Brno	64326314	Zjednodušené podlimitní řízení	Služby	22. 12. 2026	11. 1. 2027	4 800 000,00 Kč	
 
   
 	Výroba a dodávka exponátů a technologického vybavení expozice Harmonie vody, včetně související výrobní dokumentace, dopravy, instalace a zprovoznění	Techmania Science Center o.p.s.	26396645	Otevřené řízení	Dodávky	23. 12. 2026	19. 2. 2027	Neuvedeno	
@@ -91,20 +94,17 @@ Obchodní smlouvy bez zbytečných rizik
   
 	Smart Metering v Horoušanech	Obec Horoušany	00240206	Zjednodušené podlimitní řízení	Dodávky	22. 12. 2026	12. 1. 2027	3 900 000,00 Kč	
 
-  
-	FVE Teplo Braňany a FVE bytové domy Braňany (Design & Build)	Obec Braňany	00265845	Otevřené řízení	Dodávky	18. 12. 2026	7. 1. 2027	14 505 000,00 Kč	
-
 Novelizace stavebního zákona
 
+
+  
+	FVE Teplo Braňany a FVE bytové domy Braňany (Design & Build)	Obec Braňany	00265845	Otevřené řízení	Dodávky	18. 12. 2026	7. 1. 2027	14 505 000,00 Kč	
 
   
 	Dostavba úpravny vody Špindlerův Mlýn (podávání nabídek)	Město Špindlerův Mlýn	00278343	Jednací řízení s uveřejněním	Stavební práce	22. 12. 2026	7. 1. 2027	145 000 000,00 Kč	
 
   
 	Rámcová dohoda na dodávky horkých asfaltových směsí	TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ	64809447	Otevřené řízení	Dodávky	22. 12. 2026	22. 1. 2027	Neuvedeno	
-
-  
-	SMARTNET – Nákup stožárů	Technické sítě Brno, akciová společnost	25512285	Otevřené řízení	Dodávky	21. 12. 2026	 	Neuvedeno	
 Stránka 1 z 170 (2034 položek)12345. . .170
 Copyright © 2026 OTIDEA CZ s.r.o. Verze elektronického nástroje: 4.0
 Obchodní podmínky | GDPR | Manuál dodavatel | Prohlášení
