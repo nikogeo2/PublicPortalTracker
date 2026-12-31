@@ -1,6 +1,6 @@
 Zdroj: e-zakazky
 URL: https://www.e-zakazky.cz/verejne-zakazky
-Staženo: 2026-12-30T14:38:03.049246+00:00
+Staženo: 2026-12-31T14:48:26.609991+00:00
 ------------------------------------------------------------
 info@zadavatel.cz  Facebook
 Registrovat se Přihlásit se 
@@ -62,7 +62,16 @@ Předp. cena	 
 	
 		 
   
+	Centrální tiskové řešení	Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví	47114321	Otevřené řízení	Služby	30. 12. 2026	1. 2. 2027	9 500 000,00 Kč	
+
+  
+	Pojištění majetku a odpovědnosti města Tábor	Město Tábor	00253014	Otevřené řízení	Služby	30. 12. 2026	 	9 600 000,00 Kč	
+
+  
 	Automatizace výrobních linek	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	30. 12. 2026	1. 2. 2027	Neuvedeno	
+
+Kvalifikace v souladu se zákonem
+
 
   
 	Zelenina – hygienická smyčka, filtrace vzduchu	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	30. 12. 2026	1. 2. 2027	Neuvedeno	
@@ -70,11 +79,11 @@ Předp. cena	 
   
 	Lahůdky – chladírna	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	30. 12. 2026	1. 2. 2027	Neuvedeno	
 
-Kvalifikace v souladu se zákonem
-
-
   
 	Modernizace zpracovny brambor a zeleniny	Beskyd Fryčovice , a.s.	45192901	Dotační zakázka (mimo režim zákona)	Dodávky	30. 12. 2026	1. 2. 2027	Neuvedeno	
+
+Obchodní smlouvy bez zbytečných rizik
+
 
   
 	EPS pro dům čp. 2761, ul. Vídeňská, Tábor	Město Tábor	00253014	Zakázka malého rozsahu	Stavební práce	28. 12. 2026	11. 1. 2027	Neuvedeno	
@@ -82,11 +91,11 @@ Kvalifikace v souladu se zákonem
   
 	" Oprava chodníků - autobusová zastávka - úsek C a Oprava chodníků - Ulice Dědinská - úsek D"	Obec Rudice	00280895	Poptávkové řízení	Stavební práce	 	 	Neuvedeno	
 
-Obchodní smlouvy bez zbytečných rizik
-
-
   
 	" Oprava chodníků - průtah- úsek A a Oprava chodníků - průtah - úsek B"	Obec Rudice	00280895	Poptávkové řízení	Stavební práce	 	 	Neuvedeno	
+
+Novelizace stavebního zákona
+
 
   
 	VO ul. Tlustého, Elznicova	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
@@ -94,17 +103,8 @@ Obchodní smlouvy bez zbytečných rizik
   
 	Veřejné osvětlení U Dobré Vody, Bratří Karpíšků a 5. května	Obec Pchery	00234788	Zakázka malého rozsahu	Stavební práce	 	 	Neuvedeno	
 
-Novelizace stavebního zákona
-
-
   
 	Oprava místních komunikací ve Smržovce 2027	Město Smržovka	00262579	Zakázka malého rozsahu	Stavební práce	23. 12. 2026	5. 2. 2027	2 069 388,56 Kč	
-
-  
-	Restaurátorská obnova varhan v kostele svatého Jakuba v Brně v rámci projektu Interreg – kód projektu 403402G704, název projektu Sakrálne mosty Slovenska a Česka	Římskokatolická farnost u kostela sv. Jakuba, Brno	64326314	Zjednodušené podlimitní řízení	Služby	22. 12. 2026	11. 1. 2027	4 800 000,00 Kč	
-
-  
-	Výroba a dodávka exponátů a technologického vybavení expozice Harmonie vody, včetně související výrobní dokumentace, dopravy, instalace a zprovoznění	Techmania Science Center o.p.s.	26396645	Otevřené řízení	Dodávky	23. 12. 2026	19. 2. 2027	Neuvedeno	
 Stránka 1 z 170 (2034 položek)12345. . .170
 Copyright © 2026 OTIDEA CZ s.r.o. Verze elektronického nástroje: 4.0
 Obchodní podmínky | GDPR | Manuál dodavatel | Prohlášení
