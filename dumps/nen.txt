@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2026-12-31T14:48:09.278143+00:00
+Staženo: 2027-01-01T15:13:54.377410+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,16 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/26/V00038459	Tiskařské a polygrafické služby pro Petrovice u Karviné v období 2027 - 2030	Not terminated	Obec Petrovice u Karviné	07. 12. 2026 10:00
+Detail	N006/26/V00035244	OSSZ Opava - oprava technologické části kotelny - zdrojové prvky	Termination of performance	Česká správa sociálního zabezpečení	09. 11. 2026 08:00
+Detail	N006/26/V00034122	Výměna osvětlení v budově OSSZ Frýdek-Místek	Termination of performance	Česká správa sociálního zabezpečení	03. 11. 2026 09:00
+Detail	N006/23/V00022080	Technická podpora pro software a hardware TRIMBLE	Termination of performance	Ministerstvo obrany	08. 09. 2023 09:00
+Detail	N006/23/V00026589	Technická podpora pro software ERDAS	Termination of performance	Ministerstvo obrany	11. 10. 2023 15:00
+Detail	N006/23/V00031714	Technická podpora pro software INPHO - nové zadání	Termination of performance	Ministerstvo obrany	07. 12. 2023 12:00
+Detail	N006/23/V00031716	Podpora sledování pohybu osob a majetku	Termination of performance	Ministerstvo obrany	14. 11. 2023 15:00
+Detail	N006/23/V00031742	Služba Select Subscription pro software Bentley	Termination of performance	Ministerstvo obrany	14. 11. 2023 15:30
+Detail	N006/23/V00031751	Systémová podpora pro software a hardware GARMIN	Termination of performance	Ministerstvo obrany	14. 11. 2023 16:00
+Detail	N006/26/V00009805	Integrovaný systém VMF s příslušenstvím-nákup	Termination of performance	Ministerstvo obrany	12. 05. 2026 15:00
 Detail	N006/26/V00028530	„Oprava silnice III/3553 Blansko“	Awarded	Město Hrochův Týnec	
 Detail	N006/26/V00040673	Dům přírody Třeboňska stavební práce	Not terminated	Český nadační fond pro vydru	15. 01. 2027 10:00
 Detail	N006/26/V00030191	DNS – Fidaxomicin II	Awarded	Ústřední vojenská nemocnice - Vojenská fakultní nemocnice Praha	
@@ -266,7 +276,6 @@ Detail	N006/26/V00040835	RD - Zabezpečení likvidace odpadu v letech 2027-2028	
 Detail	N006/25/V00029101	Zámek Doubrava – revitalizace objektu	Awarded	Obec Doubrava	13. 10. 2025 08:00
 Detail	N006/26/V00039594	Dodávka motorové nafty z RD – výzva č. 4_2026	Termination of performance	Hasičský záchranný sbor Karlovarského kraje	
 Detail	N006/26/V00004201	VN Olomouc- rekonstrukce výtahů	Termination of performance	Vojenská nemocnice Olomouc	15. 04. 2026 09:00
-Detail	N006/26/V00009805	Integrovaný systém VMF s příslušenstvím-nákup	Awarded	Ministerstvo obrany	12. 05. 2026 15:00
 Detail	N006/26/V00041242	RD - odběr PHM a provozních kapalin prostřednictvím odběrových karet	Not terminated	Ministerstvo obrany	13. 01. 2027 08:00
 Detail	N006/26/V00019697	Vybavení učeben laboratoří Vivária - nákup	Awarded	Ministerstvo obrany	25. 09. 2026 10:00
 Detail	N006/26/V00040159	Kontejner na PHM výdejna v různých velikostech – nákup II	Not terminated	Ministerstvo obrany	01. 02. 2027 10:00
@@ -530,15 +539,6 @@ Detail	N006/26/V00024191	Externí školení pro řešitele projektů VaV (DA 3.9
 Detail	N006/26/V00041303	Nájem střelnice - Myslivecký spolek Kluky	Awarded	Krajské ředitelství policie Středočeského kraje	
 Detail	N006/26/V00036686	Smlouva o užívání střelnice a služeb spojených s tímto užíváním - Uherské Hradiště (2027-2028)	Awarded	Krajské ředitelství policie Zlínského kraje	
 Detail	N006/26/V00031853	83248 RD Nákup oděvů a obuvi pro palubní průvodčí 2026 - 2028	Awarded	Ministerstvo obrany	14. 10. 2026 08:00
-Detail	N006/26/V00041362	26-140.2 Velké Albrechtice I. - Výměna oplocení – IV. etapa	Not terminated	Správa státních hmotných rezerv	29. 01. 2027 09:00
-Detail	N006/26/V00024308	Dodávka 15 ks parek HZS pánských a 3 ks parek HZS dámských	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
-Detail	N006/26/V00026125	PROVOZOVÁNÍ KANALIZACE A ČOV VE VLASTNICTVÍ OBCE ŘÍMOV	Awarded	Obec Římov	30. 10. 2026 12:00
-Detail	N006/26/V00037628	Dílčí kupní smlouva	Awarded	Hasičský záchranný sbor Pardubického kraje	
-Detail	N006/26/V00026792	Dodávka 2810 párů ponožek modrých k PS I	Termination of performance	Hasičský záchranný sbor Ústeckého kraje	
-Detail	N006/26/V00041295	Nájem střelnice Čelákovice	Awarded	Krajské ředitelství policie Středočeského kraje	
-Detail	N006/26/V00041361	Dílčí plnění č. 11 - provedení servisní údržby a opravy u vozidla zn. Škoda Octavia	Termination of performance	Ministerstvo obrany	
-Detail	N006/26/V00028180	Renovace veřejného osvětleí	Awarded	Obec Pohořelice	
-Detail	N006/26/V00041359	Dílčí plnění č. 10 - provedení opravy vozidla zn. Škoda Octavia	Termination of performance	Ministerstvo obrany	
 LOAD ANOTHER 50
 Page
 1
