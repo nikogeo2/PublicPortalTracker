@@ -1,6 +1,6 @@
 Zdroj: nen
 URL: https://nen.nipez.cz/en/verejne-zakazky/p:vz:page=1-10
-Staženo: 2027-01-01T15:13:54.377410+00:00
+Staženo: 2027-01-02T13:57:57.201168+00:00
 ------------------------------------------------------------
 Skip to the Main content (Accesskey: o)
 Skip to the Main navigation (Accesskey: n)
@@ -39,6 +39,12 @@ CONTRACTING AUTHORITY
 	
 DEADLINE FOR SUBMITTING TENDERS
 
+Detail	N006/27/V00000002	Zpracování žádostí o dotaci a administrace dotačních projektů obce Skryje	Awarded	Obec Skryje	
+Detail	N006/26/V00000033	Hrubá Vrbka - multifunkční dům	Awarded	Obec Hrubá Vrbka	02. 02. 2026 08:00
+Detail	N006/26/V00008778	Stavební úpravy objektu č.p. 100 v obci Skryje - PD	Awarded	Obec Skryje	
+Detail	N006/26/V00041505	Koupě ročního vozu Škoda Superb	Awarded	Národní bezpečnostní úřad	
+Detail	N006/26/V00041496	Vzdělávací modul GDPO	Awarded	Národní bezpečnostní úřad	
+Detail	N006/26/V00035344	Nákup – Třístranný sklápěč pro úsek Technických služeb	Awarded	SPORTES Svitavy s.r.o.	
 Detail	N006/26/V00038459	Tiskařské a polygrafické služby pro Petrovice u Karviné v období 2027 - 2030	Not terminated	Obec Petrovice u Karviné	07. 12. 2026 10:00
 Detail	N006/26/V00035244	OSSZ Opava - oprava technologické části kotelny - zdrojové prvky	Termination of performance	Česká správa sociálního zabezpečení	09. 11. 2026 08:00
 Detail	N006/26/V00034122	Výměna osvětlení v budově OSSZ Frýdek-Místek	Termination of performance	Česká správa sociálního zabezpečení	03. 11. 2026 09:00
@@ -186,7 +192,7 @@ Detail	N006/24/V00038996	Modernizace radiového systému	Termination of performa
 Detail	N006/25/V00041541	Servisní smlouva NaS GINA 2026	Termination of performance	Hasičský záchranný sbor Pardubického kraje	19. 12. 2025 09:00
 Detail	N006/26/V00022297	Zajištění úklidových prací pro budovy okresních správ sociálního zabezpečení v Jihomoravském kraji v působnosti Územní správy sociálního zabezpečení pro Kraj Vysočina, Jihomoravský kraj a Zlínský kraj	Awarded	Česká správa sociálního zabezpečení	24. 08. 2026 12:00
 Detail	N006/26/V00007825	VN Olomouc - Odsávací systém 2026	Awarded	Vojenská nemocnice Olomouc	
-Detail	N006/24/V00019134	Společný energeticky úsporný projekt v objektech MPO k realizaci metodou EPC za podpory programu ENERGOV	Not terminated	Ministerstvo průmyslu a obchodu	
+Detail	N006/24/V00019134	Společný energeticky úsporný projekt v objektech MPO k realizaci metodou EPC za podpory programu ENERGOV	Not terminated	Ministerstvo hospodářství	
 Detail	N006/26/V00039543	Minitendr 14/2026_Brožovaná kniha "Silva Gabreta 2026"	Awarded	Správa Národního parku Šumava	
 Detail	N006/26/V00032036	Windows Server 2025 Datacenter , 16 CORE	Termination of performance	Hasičský záchranný sbor Pardubického kraje	10. 11. 2026 09:00
 Detail	N006/26/V00038168	RD - komplexní zabezpečení praní zdravotnického prádla, lůžkovin a vojenské výstroje pro pracoviště Liberec v roce 2027-2029.	Awarded	Ministerstvo obrany	02. 12. 2026 23:59
@@ -533,12 +539,6 @@ Detail	N006/26/V00033724	Dodávka zdravotnických batohů s vybavením	Terminati
 Detail	N006/23/V00031078	„Zajištění bezpečnostních služeb a pultu centralizované ochrany pro objekty Národního technického muzea oblast Praha“	Awarded	Národní technické muzeum	11. 12. 2023 10:00
 Detail	N006/26/V00019614	GŘ OL – Služební pracovní stejnokroje 2026 (VZN)	Not terminated	Vězeňská služba České republiky	20. 01. 2027 10:00
 Detail	N006/26/V00041180	RZ Sloup - Oprava koupelen v suterénu	Not terminated	Středisko společných činností AV ČR, v. v. i.	08. 01. 2027 10:00
-Detail	N006/26/V00041366	Dílčí plnění č. 12 - provedení opravy vozidla zn. Škoda Octavia	Termination of performance	Ministerstvo obrany	
-Detail	N006/23/V00035615	„Zajištění bezpečnostních služeb a pultu centralizované ochrany pro objekty Národního technického muzea Čelákovice, Chomutov a Plasy“	Awarded	Národní technické muzeum	09. 01. 2024 11:00
-Detail	N006/26/V00024191	Externí školení pro řešitele projektů VaV (DA 3.9.4.)	Awarded	Český hydrometeorologický ústav	18. 09. 2026 10:00
-Detail	N006/26/V00041303	Nájem střelnice - Myslivecký spolek Kluky	Awarded	Krajské ředitelství policie Středočeského kraje	
-Detail	N006/26/V00036686	Smlouva o užívání střelnice a služeb spojených s tímto užíváním - Uherské Hradiště (2027-2028)	Awarded	Krajské ředitelství policie Zlínského kraje	
-Detail	N006/26/V00031853	83248 RD Nákup oděvů a obuvi pro palubní průvodčí 2026 - 2028	Awarded	Ministerstvo obrany	14. 10. 2026 08:00
 LOAD ANOTHER 50
 Page
 1
